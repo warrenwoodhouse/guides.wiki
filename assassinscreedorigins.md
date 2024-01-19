@@ -3,7 +3,7 @@ Welcome to my Assassin’s Creed: Origins Unofficial Walkthrough Guide.
 Guide by [Warren Woodhouse](https://warrenwoodhouse.tumblr.com/)
 
 # Pages
-* [Missions](/warrenwoodhouse/guides/wiki/assassinscreedorigins-missions)
-* [Locations](/warrenwoodhouse/guides/wiki/assassinscreedorigins-locations)
-* [Targets](/warrenwoodhouse/guides/wiki/assassinscreed-targets#assassins-creed-origins)
-* [DLCs](/warrenwoodhouse/guides/wiki/assassinscreedorigins-missions#dlcs)
+* [Missions](https://github.com/warrenwoodhouse/guides/wiki/assassinscreedorigins%E2%80%90missions)
+* [Locations](https://github.com/warrenwoodhouse/guides/wiki/assassinscreedorigins%E2%80%90locations)
+* [Targets](https://github.com/warrenwoodhouse/guides/wiki/assassinscreed%E2%80%90targets#assassins-creed-origins)
+* [DLCs](https://github.com/warrenwoodhouse/guides/wiki/assassinscreedorigins%E2%80%90missions#dlcs)
