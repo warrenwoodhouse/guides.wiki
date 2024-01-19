@@ -200,21 +200,27 @@
 6. Roman Attack
 
 # DLCs
-## Secrets of the First Pyramids DLC (DLC01)
+## Secrets of the First Pyramids DLC
+> DLC01
+
 ### Main Quests - Secrets of the First Pyramids DLC
 1. Secrets of the First Pyramids
 
 ### Side Quests - Secrets of the First Pyramids DLC
 None
 
-## Ambush At Sea DLC (DLC02)
+## Ambush At Sea DLC
+> DLC02
+
 ### Main Quests - Ambush At Sea DLC
-1. Ambush At Sea
+1. [Ambush At Sea](/warrenwoodhouse/guides/wiki/assassinscreedorigins-ambushatsea)
 
 ### Side Quests - Ambush At Sea DLC
 None
 
-## Trials of the Gods DLC (DLC03)
+## Trials of the Gods DLC
+> DLC03
+
 ### Main Quests - Trials of the Gods DLC
 1. Trial of Anubis
 2. Trial of Sobek
@@ -223,7 +229,9 @@ None
 ### Side Quests - Trials of the Gods DLC
 None
 
-## Discovery Tour: Ancient Egypt DLC (DLC04)
+## Discovery Tour: Ancient Egypt DLC
+> DLC04
+
 ### Main Quests - Discovery Tour: Ancient Egypt DLC
 1. Introduction
 2. Add
@@ -241,7 +249,9 @@ None
 ### Side Quests - Discovery Tour: Ancient Egypt DLC
 None
 
-## The Hidden Ones DLC (DLC05)
+## The Hidden Ones DLC
+> DLC05
+
 ### Main Quests - The Hidden Ones DLC
 1. The Hidden Ones
 2. The Land of Turquoise
@@ -266,21 +276,27 @@ None
 #### Arsinoe Nome
 1. Shards from a Star
 
-## Lights Among the Dunes DLC (DLC06)
+## Lights Among the Dunes DLC
+> DLC06
+
 ### Main Quests - Lights Among the Dunes DLC
 1. Lights Among the Dunes
 
 ### Side Quests - Lights Among the Dunes DLC
 None
 
-## Horde Mode DLC (DLC07)
+## Horde Mode DLC
+> DLC07
+
 ### Main Quests - Horde Mode DLC
 1. Horde Mode
 
 ### Side Quests - Horde Mode DLC
 None
 
-## The Curse of the Pharaohs DLC (DLC08)
+## The Curse of the Pharaohs DLC
+> DLC08
+
 ### Main Quests - The Curse of the Pharaohs DLC
 1. The Curse of the Pharaohs
 2. No Honor Amongst Thebes
