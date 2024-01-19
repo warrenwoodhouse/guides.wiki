@@ -65,7 +65,7 @@
 10. Phylakitai in the Eye
 11. Cat’s Cradle
 
-### Kanopos
+### Kanopos Nome
 1. Old Times
 2. Wild Ride
 3. Blue Hooligans
