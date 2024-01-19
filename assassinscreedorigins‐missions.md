@@ -27,13 +27,13 @@
 25. [Birth of the Creed](/warrenwoodhouse/guides/wiki/assassinscreedorigins-birthofthecreed) (Trophy: The End)
 
 ## Side Quests
-### SPECIAL
+### Special
 1. A Gift from the Gods
 2. Incoming Threat
 3. Here Comes a New Challenger
 4. Phylakes’ Prey
 
-### SIWA
+### Siwa
 1. Gear Up
 2. Family Reunion
 3. Water Rats
@@ -43,7 +43,7 @@
 7. Prisoners in the Temple
 8. Bayek’s Promise
 
-### LAKE MAREOTIS
+### Lake Mareotis
 1. Hidden Tax
 2. The Book of the Dead
 3. Ambush in the Temple
@@ -52,7 +52,7 @@
 6. Birthright
 7. Taste of Her Sting
 
-### ALEXANDRIA
+### Alexandria
 1. The Accidental Philosopher
 2. The Last Bodyguard
 3. Higher Education
@@ -65,25 +65,25 @@
 10. Phylakitai in the Eye
 11. Cat’s Cradle
 
-### KANOPOS
+### Kanopos
 1. Old Times
 2. Wild Ride
 3. Blue Hooligans
 4. The Weasel
 5. The Hungry River
 
-### HERAKLEION NOME
+### Herakleion Nome
 1. Recon Work
 2. Loose Cargo
 3. Reunion
 4. Predator to Prey
 
-### SAP-MEH NOME
+### Sap-Meh Nome
 1. In Protest
 2. Thick Skin
 3. Fair Trade
 
-### SAPI-RES NOME
+### Sapi-Res Nome
 1. Informant Table
 2. Conflicts of Interest
 3. Smoke Over Water
@@ -96,13 +96,13 @@
 10. Worker’s Lament
 11. The Old Library
 
-### GIZA
+### Giza
 1. The Planetarium
 2. Precious Bonds
 3. What’s Yours is Mine
 4. A Gift from the Gods
 
-### MEMPHIS
+### Memphis
 1. A Dream of Ashes
 2. Blood in the Water
 3. Odor Most Foul
@@ -111,16 +111,16 @@
 6. The Baker’s Dilemma
 7. Mortem Romanum
 
-### SAQQARA NOME
+### Saqqara Nome
 1. Rites of Anubis
 2. First Blood
 3. When Night Falls
 4. A Rebel Alliance
 
-### ATEF-PEHU NOME
+### Atef-Pehu Nome
 1. The Matriarch
 
-### FAIYUM
+### Faiyum
 1. Murder in the Temple
 2. Feeding Faiyum
 3. Curse of the Wadjet
@@ -132,7 +132,7 @@
 9. Fires of Dionysias
 10. Demons in the Desert
 
-### FAIYUM OASIS
+### Faiyum Oasis
 1. The Champion
 2. The Man Beast
 3. Sobek’s Tears
@@ -141,10 +141,10 @@
 6. Shadya’s Rest
 7. Fighting for Faiyum
 
-### UAB NOME
+### Uab Nome
 1. Seven Farmers (Trophy: Seven Farmers)
 
-### GREEN MOUNTAINS
+### Green Mountains
 1. Unseeing Eyes
 2. One Bad Apple
 3. The Good Roman
@@ -154,10 +154,10 @@
 7. Carpe Diem
 8. Shadows of Apollo
 
-### MARMARICA
+### Marmarica
 1. His Secret Service
 
-### KYRENAIKA
+### Kyrenaika
 1. The Flea of Cyrene
 2. The Lure of Glory
 3. The Mousetrap
@@ -171,7 +171,7 @@
 11. My Brother for a Horse
 12. Here Comes a New Challenger
 
-### ISOLATED DESERT
+### Isolated Desert
 1. Plight of the Rebels
 
 ## Unmarked Quests
@@ -253,17 +253,17 @@ None
 8. The Greater Good (Trophy: The Greater Good)
 
 ### Side Quests - The Hidden Ones DLC
-#### KLYSMA NOME
+#### Klysma Nome
 1. Rise of Shaqilat
 2. Howls of the Dead
 3. The Ballad of Si-Mut and Gertha
 4. The Killer Shadow
 5. Shadows of the Scarab
 
-#### MADIAMA NOME
+#### Madiama Nome
 1. Respect Thy Brother
 
-#### ARSINOE NOME
+#### Arsinoe Nome
 1. Shards from a Star
 
 ## Lights Among the Dunes DLC (DLC06)
@@ -298,12 +298,12 @@ None
 14. A Pharaoh’s Ka
 
 ### Side Quests - The Curse of the Pharaohs DLC
-#### THEBES
+#### Thebes
 1. The Theban Triad
 2. Master of the Secret Things
 3. Perchance to Dream
 
-#### THEBAN NECROPOLIS
+#### Theban Necropolis
 1. Burnt Offerings
 2. A Sister’s Vow
 3. Idol Hands
@@ -311,28 +311,28 @@ None
 5. A Motherless Child
 6. Unfair Trade
 
-#### THEBES NOME
+#### Thebes Nome
 1. Crocodile Tears
 2. National Treasures
 
-#### YEBU NOME
+#### Yebu Nome
 1. Losers Weepers
 2. Fish Out Of Water
 3. Laid to Rest
 
-#### AARU
+#### Aaru
 1. Love or Duty
 
-#### ATEN
+#### Aten
 1. Gods or Creed
 2. The Cat
 3. The Ibis
 4. The Hawk
 
-#### HEB SED
+#### Heb Sed
 1. Follower or Leader
 
-#### DUAT
+#### Duat
 1. Shield or Blade
 2. A Necessary Evil
 3. Khepri’s Amulet
