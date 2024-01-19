@@ -1,1 +1,481 @@
-Add
+# Main Game
+## Italy
+### Tyrrhenian Sea
+* Tyrrhenian Sea
+
+### Rome
+#### Unknown District
+* Theatre of Pompey
+
+#### Antico District
+* The Senate of Rome
+
+#### Pantheon District
+* Assassin Bureau
+
+## Libya
+### Paraitonion
+* Add
+
+### Mesogeios Sea
+* West Mediterranean Trireme
+
+### Kyrenaika
+* Apollonia
+* Lighthouse of Apollonia (Fast Travel)
+* Apollonia Fields
+* Apollonia Roman Barracks
+* Silphion Farm
+* Sunken Shrine of Aristoteles
+* Thibron Expedition Shipwreck
+
+### Cyrene
+City
+
+* Akropolis District
+* > Roman Akropolis
+* > Cyrene Symposium
+* > Apollonion of Cyrene (Temple of Apollo)
+* > Tomb of Battos
+* Agora District
+* > Temple of Nike
+* > Cyrene Agora
+* Apollonia Street
+* > Cyrene Bathhouse
+* > Cyrene Barracks
+* > North Gate
+* Main Street
+* > Diocles’ House
+* > Cyrene Arena (Gladiator Arena)
+* > Main Gate
+* > Temple of Zeus (Fast Travel)
+* Craftsmen District
+* > Tavern
+* > Brothel
+* > South Gate
+
+### Marmarica
+* Add
+
+### Green Mountains
+* Add
+
+### Libue
+* Add
+
+## Egypt
+### Great Green Sea
+* East Mediterranean Trireme
+* Ahment Anchorage
+
+### Alexandria
+City
+
+* Pharos Island
+* > Pharos Garrison
+* > Great Lighthouse (Fast Travel)
+* > Iseion
+* > Pharos Beach (unmarked)
+* Pharos Bay Island
+* Pharos Bay
+* Kibotos Arsenal
+* Emporion Berthed Trireme
+* Great Library
+* Great Symposium (unmarked)
+* Armory
+* Tomb of Alexander the Great
+* Great Synagogue
+* Canopic Way (unmarked)
+* Eastern Canopic Gate (unmarked)
+* Western Canopic Gate (unmarked)
+* Royal Palace
+* Akra Garrison
+* Add
+* Add
+* South Wall Guard Post
+* Narrow Crevice
+* Sarapeion (Fast Travel)
+* Add
+* Assassin’s Hideout (unmarked)
+* Great Bathhouse (unmarked)
+
+### Lake Mareotis
+* North Mareotis Trireme
+* Mareia Anchorage
+* Sunken Desmoterion Ship
+* Dead Men Tell No Tales (Fast Travel)
+* Adexios Naftis Shipwreck
+* Hippopotamus Lair
+* Lost Crypt (Fast Travel)
+* South Mareotis Trireme
+* Crocodile Lair
+* Temple of Sekhmet in Yamu (Village) (Fast Travel)
+* Hypostyle Hall (Fast Travel)
+* Vulture Lair
+* Hippopotamus Lair
+* Lakeside Villa Outpost
+* Anoia Cave
+* Abandoned Temple Hideout
+* Unnamed (Fast Travel)
+
+### Kanopos Nome
+* Eastern Canopic Gate (unmarked)
+* Canopic Way (unmarked)
+* Aristoteles Shrine
+* Requisitioned Tavern
+* Heket Beer Cache
+* Apollodorus’ Estate (Village) (Fast Travel)
+* Hamew Hut
+* Camp Menouthis
+* Kheruef’s Shelter
+* Shrine of Serapis
+* Als Hideout
+* Sunken Temple of Sarapeion
+* Zephyros Stables
+* Hippodrome
+* Kanopos (Village) (Fast Travel)
+* Crocodile Lair
+* Menelaite Trireme
+* Kanopos Lighthouse (Fast Travel)
+
+### Herakleion Nome
+* Irsu’s Huts
+* Lah Hideout
+* Camp Nisi
+* Nisi Lighthouse (Fast Travel)
+* Nile Delta
+* Nile River
+* Herakleion River
+* Liontari Debacle
+* Sap-Meh Anchorage
+* Wdj-ur Wreck
+* Thenessos Hideout
+* Mithidrates Roman Camp
+* Mithidrates Lighthouse (Fast Travel)
+* Roman Camp of Jumbe (War Elephant)
+* Meketre’s Cache
+* Yw Huts (Village) (Fast Travel)
+* Crocodile Lair
+* Dismal Tree
+* Demesne of Sekhem
+* Neith Cradle Hideout
+* Nile Delta Ship
+* Crocodile Lair
+* Outskirts of Herakleion
+* Herakleion Lighthouse (Fast Travel)
+* Herakleion (Village)
+* Temple of Khonsou
+* Home of Nehi
+* Chata Pond
+* Elephas Remains
+* Zoiontegoi Shipwreck
+* Hippopotamus Lair
+* Carcer Roman Compound
+* Natho (Village) (Fast Travel)
+* Galenos’ House
+* Desher Bluff
+* Huntress Cave
+* Crocodile Lair
+* Unnamed Temple (Fast Travel)
+
+### Sap-Meh Nome
+* Canopic River
+* Add
+
+### Ka-Khem Nome
+* Temple of Hathor (Fast Travel)
+* Hathor Stone Circle
+* Lion Lair
+* Khensu Anchorage
+* Khem Trireme
+* Sebennytos Shipwreck
+* Dasos Hideout
+* Abandoned Trireme
+* Nile River
+* Nile Delta
+* Canopic River
+
+### Im-Khent Nome
+* Nile Delta
+* Add
+
+### Sapi-Res Nome
+* Canopic River
+* Add
+
+### Khensu Nome
+* Add
+
+### Iment Nome
+* Add
+
+### Giza
+City
+
+* Great Sphinx (Great Sphinx of Giza) (Tomb) (Fast Travel)
+* Mausoleion of Crow
+* Lost Village
+* Depleted Quarry Hideout
+* Per-Wsir Hideout
+* Camp Kataskinono
+* Hyena Lair
+* Adorer of Thoth Tomb
+* Khentkawes Hideout
+* Sphinx Passageway
+* Eesfet Oon-m’Aa Poo (Isu Vault)
+* Eastern Cemetery Mastaba
+* Khufu Temple Hideout
+* Tomb of Khufu (Great Pyramid of Giza) (Tomb) (Fast Travel)
+* Hemon Mastaba
+* Tomb of Khafre (Tomb)
+* Tomb of Menkaure (Tomb)
+
+### Isolated Desert
+* Add
+
+### Black Desert
+* Add
+
+### Great Sand Sea
+* Add
+
+### White Desert
+None
+
+### Siwa
+City
+
+* Siwa (City)
+
+### Qattara Depression
+* Bayek of Siwa’s Tomb: add
+
+### Ineb-Hedjet Nome
+* Old Cairo: Kerkasoros Outpost
+* Kerkasoros Outpost
+* Kerkasoros (Village) (Fast Travel)
+* Plesionhudor Hideout
+* Hugros Crossing Watchtower
+* Abandoned Temple of Kherty
+* Pyramides Wharf
+* Castoff Temple of Hapi
+* Altar to Hapi
+* Winbe
+* Akronisos Camp
+* Upper Nile Trireme
+* Anchorage
+* Camp Agrophylake
+* Crocodile Lair
+* Akhet’s Crown
+* Pr-Hapi-n-Iwnw (Village) (Fast Travel)
+* Per Ousir (Village) (Fast Travel)
+* Nile River
+
+### Memphis
+City
+
+* Memphis
+* Nile River
+* Assassin’s Bureau of The Hidden Ones
+
+### Saqqara Nome
+* Saqqara Necropolis
+* Tomb of Djoser (Fast Travel)
+* Bent Pyramid of Sneferu
+* Tomb of Sneferu
+* Add (Fast Travel)
+* Leopard Lair
+* Cobra Lair
+* Per Our Hideout
+* Vulture Lair
+* Stranded Natron Caravan
+* Hugros Hideout
+* Mryitmw High
+* Hyena Lair
+* Unfortunate Stash
+* Nitria (Village)
+* Ekdikesis Outpost
+* Psammos Hideout
+* Add (Fast Travel)
+* Ruined Temple of Mafdet
+* Cleon Canal
+* Nile River
+
+### Atef-Pehu Nome
+* Nile River
+* Add
+
+### Faiyum
+* Lake Moeris (The Faiyum)
+* East Moeris Trireme
+* Leopard Lair
+* Pisces Stone Circle
+* Ketket Cove Hideout
+* Bakchias
+* Karanis (Village)
+* Sarapeion of Karanis (Fast Travel)
+* > Underground Stash
+* Senwosret II Temple
+* Sunken Temple of Pnepheros
+* Shi-wer Anchorage
+* Soknopaiou Nesos (Village)
+* Wadjet’s Burrow
+* Vault of Splendors (Fast Travel)
+* Covert Grain Store
+* West Moeris Trireme
+* Golden Horn Island
+* Beached Trireme Camp
+* Pannouki Hideout
+* Vulture Lair
+* Sea of Sobek Anchorage
+* Abandoned Fishing Village
+* Taweret Stone Circle
+* Hippopotamus Lair
+* Add (Fast Travel)
+* Hyena Lair
+* Dionysias Caravanserai
+* Dionysias (Village)
+* Requisitioned Dionysias House
+* Dionysias Wharf
+* Philoteris
+* Euhemeria (Village)
+* Seized Oikos
+* Euhemeria Royal Granary
+* Add (Fast Travel)
+* Valley Market
+* Euhemeria Lighthouse Camp (Fast Travel)
+* Sunken Trireme
+* Okteres Blockade
+* Wrecked Felucca
+* Eremites Hideout
+
+### Faiyum Oasis
+City
+
+* Krokodilopolis (City)
+* Gladiator Arena
+* South Moeris Trireme
+* Docked Naukleros Ship
+* Neorion Naval Arsenal
+* Confiscated Stathmos
+* Faiyum Nomarch Villa
+* Schena Wab
+* Temple of Sobek
+* Rubbayat Necropolis
+* Immersed Reed Pakton
+* Crocodile Lair
+* House of Iwn
+* Psenhyris Trireme Wharf
+* Philadelphia Stables (Fast Travel)
+* Kerkesoucha Granary
+* Piamouei Colossi
+* Sesen Grotto
+* Philadelphia
+* Philadelphia Royal Granary
+* Hephaistias Wharf
+
+### White Desert Oasis
+* Djbt Jm Hideout
+* Larder Station Hideout
+* Desert Waterfalls Hideout
+* Whymhty Vault
+* The Great Twins Stone Circle (Fast Travel)
+* White Desert Sobek Ruins
+* Desheret Dewu
+* Hideout of Herwennefer (War Elephant)
+
+### Uab Nome
+* Kleithra Canal
+* Hippopotamus Lair
+* Overwatch Tower
+* Trireme Stranding Camp
+* Ravaged Outpost
+* Tomb of the Cynic
+* Dioryx Megale Wharf
+* Hyena Lair
+* Arsinoites Quarry Hideout
+* Horus Stone Circle (Fast Travel)
+* Hippopotamus Lair
+* Camp of Qetesh & Resheph (War Elephant)
+* Senehem Depths
+* The Scales Stone Circle
+* Leopard Lair
+* Nile River
+
+### Haueris Nome
+* Kleithra Canal
+* Cleon Canal
+* Metallon Docks
+* Limestone Quarry
+* Fort Boubastos
+* Cleon’s Dam
+* Cleon’s Wharf
+* Lion Lair
+* Add (Fast Travel)
+* Temple of Thoth
+* > Temple Archives
+* Hermopolis (Village)
+* Etesias’ Olive Grove
+* Tomb of Smenkhkare
+* > Eeyoo Sekedoo Aat (Isu Vault)
+* Iw Forgotten Cache
+* Kleithra Dam
+* Tomb of Amenemhat III (Fast Travel)
+* Nile River
+
+### Desheret Desert
+* Seth-Anat Tomb (Tomb)
+* > Qeneb too Kah’Aiye (Isu Vault)
+
+## Mentioned Only
+* Neapolis: Neapolis, Edonis, Greece.
+
+## Roman Sites
+* Kyrenaika Roman Citadel
+* Roman Watchtower
+* Roman Camp of Surus
+* Roman Quarry Camp
+* Auritina Roman Tower
+* Akabis Roman Tower
+* Balagrae Roman Barracks
+* Thintis Roman Tower
+* Collis Roman Hunting Camp
+* Roman Akropolis: Cyrene
+* Apollonia Roman Barracks
+* Hydrax Roman Camp
+* Livius Roman Tower
+* Bemulos Roman Tower
+* Chersonesos Roman Fort
+* Legio XXXVII Roman Docks
+* Carcer Roman Compound
+* Mithidrates Roman Camp
+
+## DLCs
+### Secrets of the First Pyramids DLC (DLC01)
+* Add
+
+### Ambush At Sea DLC (DLC02)
+#### Mediterranean Sea
+* Gulf of Egypt
+
+### Trials of the Gods DLC (DLC03)
+* Trial of Anubis
+* Trial of Sobek
+* Trial of Sekhmet
+
+### Discovery Tour: Ancient Egypt (DLC04)
+* Opening Logo Cinematic Sequence
+
+### The Hidden Ones DLC (DLC05)
+#### Sinai
+* Add
+
+### Lights Among the Dunes DLC (DLC06)
+* Add
+
+### Horde Mode DLC (DLC07)
+* Add
+
+### The Curse of the Pharaohs DLC (DLC08)
+#### Valley of the Kings
+* Add
