@@ -75,19 +75,29 @@ This is a list of Gear that is already selected during the main story quests. In
 * > Tool Pouch: Level 1
 
 # DLCs
-## Secrets of the First Pyramids DLC (DLC01)
+## Secrets of the First Pyramids DLC
+> DLC01
+
 N/A
 
-## Ambush At Sea DLC (DLC02)
+## Ambush At Sea DLC
+> DLC02
+
 * > Aya’s Gear
 
-## Trials of the Gods DLC (DLC03)
+## Trials of the Gods DLC
+> DLC03
+
 N/A
 
-## Discovery Tour: Ancient Egypt DLC (DLC04)
+## Discovery Tour: Ancient Egypt DLC
+> DLC04
+
 * > Outfit: Any character model included in the Selection Wheel
 
-## The Hidden Ones DLC (DLC05)
+## The Hidden Ones DLC
+> DLC05
+
 ### Ranged - The Hidden Ones DLC
 * > A: Desert Companion
 * > B: Combat Bow
@@ -104,13 +114,19 @@ N/A
 * > Mount 1: Wanderer
 * > Mount 2: add
 
-## Lights Among the Dunes DLC (DLC06)
+## Lights Among the Dunes DLC
+> DLC06
+
 N/A
 
-## Horde Mode DLC (DLC07)
+## Horde Mode DLC
+> DLC07
+
 N/A
 
-## The Curse of the Pharaohs DLC (DLC08)
+## The Curse of the Pharaohs DLC
+> DLC08
+
 ### Ranged - The Curse of the Pharaohs DLC
 * > A: Desert Companion
 * > B: Combat Bow
