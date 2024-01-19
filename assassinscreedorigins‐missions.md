@@ -1,30 +1,30 @@
 # Main Game
 ## Main Quests
-1. [The Heron Assassination](/warrenwoodhouse/guides/wiki/assassinscreedorigins-theheronassassination)
-2. [Homecoming](/warrenwoodhouse/guides/wiki/assassinscreedorigins-homecoming)
-3. [The Oasis](/warrenwoodhouse/guides/wiki/assassinscreedorigins-theoasis)
-4. [The False Oracle](/warrenwoodhouse/guides/wiki/assassinscreedorigins-thefalseoracle) (Trophy: Prologue)
-5. [May Amun Walk Beside You](/warrenwoodhouse/guides/wiki/assassinscreedorigins-mayamunwalkbesideyou)
-6. [Aya](/warrenwoodhouse/guides/wiki/assassinscreedorigins-aya) (Trophy: add)
-7. [Gennadios the Phylakitai](/warrenwoodhouse/guides/wiki/assassinscreedorigins-gennadiosthephylakitai)
-8. [End of The Snake](/warrenwoodhouse/guides/wiki/assassinscreedorigins-endofthesnake)
-9. [Egypt’s Medjay](/warrenwoodhouse/guides/wiki/assassinscreedorigins-egyptsmedjay)
-10. [The Scarab’s Sting](/warrenwoodhouse/guides/wiki/assassinscreedorigins-thescarabssting)
-11. [The Scarab’s Lies](/warrenwoodhouse/guides/wiki/assassinscreedorigins-thescarabslies)
-12. [Pompeius Magnus](/warrenwoodhouse/guides/wiki/assassinscreedorigins-pompeiusmagnus) (Trophy: add)
-13. [The Hyena](/warrenwoodhouse/guides/wiki/assassinscreedorigins-thehyena)
-14. [The Lizard’s Mask](/warrenwoodhouse/guides/wiki/assassinscreedorigins-thelizardsmask)
-15. [The Lizard’s Face](/warrenwoodhouse/guides/wiki/assassinscreedorigins-thelizardsface)
-16. [The Crocodile’s Scales](/warrenwoodhouse/guides/wiki/assassinscreedorigins-thecrocodilesscales)
-17. [The Crocodile’s Jaws](/warrenwoodhouse/guides/wiki/assassinscreedorigins-thecrocodilesjaws)
-18. [Way of the Gabiniani](/warrenwoodhouse/guides/wiki/assassinscreedorigins-wayofthegabiniani)
-19. [Aya: Blade of the Goddess](/warrenwoodhouse/guides/wiki/assassinscreedorigins-ayabladeofthegoddess)
-20. [The Battle of the Nile](/warrenwoodhouse/guides/wiki/assassinscreedorigins-thebattleofthenile)
-21. [The Aftermath](/warrenwoodhouse/guides/wiki/assassinscreedorigins-theaftermath)
-22. [The Final Weighing](/warrenwoodhouse/guides/wiki/assassinscreedorigins-thefinalweighing) (Trophy: add)
-23. [Last of the Medjay](/warrenwoodhouse/guides/wiki/assassinscreedorigins-lastofthemedjay)
-24. [Fall of an Empire, Rise of Another](/warrenwoodhouse/guides/wiki/assassinscreedorigins-fallofanempireriseofanother)
-25. [Birth of the Creed](/warrenwoodhouse/guides/wiki/assassinscreedorigins-birthofthecreed) (Trophy: The End)
+1. [The Heron Assassination](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90theheronassassination)
+2. [Homecoming](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90homecoming)
+3. [The Oasis](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90theoasis)
+4. [The False Oracle](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thefalseoracle) (Trophy: Prologue)
+5. [May Amun Walk Beside You](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90mayamunwalkbesideyou)
+6. [Aya](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90aya) (Trophy: add)
+7. [Gennadios the Phylakitai](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90gennadiosthephylakitai)
+8. [End of The Snake](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90endofthesnake)
+9. [Egypt’s Medjay](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90egyptsmedjay)
+10. [The Scarab’s Sting](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thescarabssting)
+11. [The Scarab’s Lies](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thescarabslies)
+12. [Pompeius Magnus](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90pompeiusmagnus) (Trophy: add)
+13. [The Hyena](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thehyena)
+14. [The Lizard’s Mask](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thelizardsmask)
+15. [The Lizard’s Face](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thelizardsface)
+16. [The Crocodile’s Scales](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thecrocodilesscales)
+17. [The Crocodile’s Jaws](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thecrocodilesjaws)
+18. [Way of the Gabiniani](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90wayofthegabiniani)
+19. [Aya: Blade of the Goddess](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90ayabladeofthegoddess)
+20. [The Battle of the Nile](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thebattleofthenile)
+21. [The Aftermath](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90theaftermath)
+22. [The Final Weighing](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thefinalweighing) (Trophy: add)
+23. [Last of the Medjay](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90lastofthemedjay)
+24. [Fall of an Empire, Rise of Another](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90fallofanempireriseofanother)
+25. [Birth of the Creed](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90birthofthecreed) (Trophy: The End)
 
 ## Side Quests
 ### Special
@@ -213,7 +213,7 @@ None
 > DLC02
 
 ### Main Quests - Ambush At Sea DLC
-1. [Ambush At Sea](/warrenwoodhouse/guides/wiki/assassinscreedorigins-ambushatsea)
+1. [Ambush At Sea](/warrenwoodhouse/guides/wiki/assassinscreedorigins%E2%80%90ambushatsea)
 
 ### Side Quests - Ambush At Sea DLC
 None
