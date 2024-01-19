@@ -9,10 +9,10 @@ Add
 * Dark Oracle | Memory: add | Location: add, Cyprus
 * Shalim | Memory: add | Location: add, Cyprus
 * Shahar | Memory: add | Location: add, Cyprus
-* Armand Bouchart | Memory: add | Location: add, Cyprus | title: Grand Master
+* Armand Bouchart “Grand Master of Cyprus” | Memory: add | Location: add, Cyprus
 
 ## Assassin’s Creed: Altaïr’s Chronicles
-Add
+* Add
 
 ## Assassin’s Creed: Memories
 * Jochi Khan | Memory: add | Location: Central Asia
@@ -39,7 +39,7 @@ Add
 * Girolamo Savonarola | Memory: Bonfire of the Vanities | Location: Oltrarno District, Florence, Italy
 
 ## Assassin’s Creed: Brotherhood
-* Juan Borgia the Elder | Memory: add | Location: Sistine Chapel, Vaticano District, Rome, Italy
+* Juan Borgia the Elder “Grand Master of the Vatican” | Memory: add | Location: Sistine Chapel, Vaticano District, Rome, Italy
 * Octavian de Valois | Memory: add | Location: add
 * Lucrezia Borgia | Memory: add | Location: add
 * Cesare Borgia | Memory: add | Location: add
@@ -59,41 +59,41 @@ Add
 * Prince Sayid Ahmet “Grand Master of Turkey” | Memory: add | Location: add
 
 ## Assassin’s Creed III
-* Miko | Memory: Sequence 1, Memory 2: A Deadly Performance | Location: Theatre Royal, Covent Garden, City of Westminster, London, UK
-* Silas Thatcher | Memory: Sequence 2, Memory 5: Infiltrating Southgate | Location: Southgate, Boston Neck, South District, Boston
-* Edward Braddock | Memory: Sequence 3, Memory 3: The Braddock Expedition | Location: Fort Duquesne Trail, Black Creek, Frontier
-* William Johnson | Memory: Sequence 6, Memory 4: Hostile Negotiations | Location: Johnson Hall, John’s Town, Frontier
-* John Pitcairn | Memory: Sequence 7, Memory 4: Battle of Bunker Hill | Location: Breed’s Hill, Bunker Hill
-* Thomas Hickey | Memory: Sequence 8, Memory 3: Public Execution | Location: City Hall, East District, New York
-* Benjamin Church’s Decoy | Memory: Sequence 9, Memory 3: The Foam and the Flames | Location: Smith and Company Brewery, East District, New York
-* Benjamin Church | Memory: Sequence 9, Memory 4: A Bitter End | Location: add, Caribbean Sea, Atlantic Ocean, Oceania
-* Kanen’tó:kon | Memory: Sequence 10, Memory 2: Broken Trust | Location: Kanièn:keh Nation Territory, Kanièn:keh, Frontier
-* Daniel Cross | Memory: Sequence Present, Present: Abstergo | Location: Abstergo Industries, Vaticano District, Rome, Italy
-* Warren Vidic | Memory: Sequence Present, Present: Abstergo | Location: Abstergo Industries, Vaticano District, Rome, Italy
-* Nicholas Biddle “add” | Memory: add | Location: add
-* Haytham Kenway “Grand Master of the Colonies” | Memory: add | Location: Fort George, Military District, East District, New York
-* Ship Captain | Memory: add | Location: HMS Jersey, East River, New York
-* Charles Lee | Memory: add | Location: add
+* Miko | Memory: Sequence 1, Memory 2: A Deadly Performance | Location: Theatre Royal, Covent Garden, City of Westminster, London, UK | Associates: British Brotherhood
+* Silas Thatcher | Memory: Sequence 2, Memory 5: Infiltrating Southgate | Location: Southgate, Boston Neck, South District, Boston | Associates: British Continental Army
+* Edward Braddock | Memory: Sequence 3, Memory 3: The Braddock Expedition | Location: Fort Duquesne Trail, Black Creek, Frontier | Associates: British Continental Army
+* William Johnson | Memory: Sequence 6, Memory 4: Hostile Negotiations | Location: Johnson Hall, John’s Town, Frontier | Associates: Templar Order
+* John Pitcairn | Memory: Sequence 7, Memory 4: Battle of Bunker Hill | Location: Breed’s Hill, Bunker Hill | Associates: Templar Order
+* Thomas Hickey | Memory: Sequence 8, Memory 3: Public Execution | Location: City Hall, East District, New York | Associates: Templar Order
+* Benjamin Church’s Decoy | Memory: Sequence 9, Memory 3: The Foam and the Flames | Location: Smith and Company Brewery, East District, New York | Associates: British Brotherhood; Benjamin Church
+* Benjamin Church | Memory: Sequence 9, Memory 4: A Bitter End | Location: add, Caribbean Sea, Atlantic Ocean, Oceania | Associates: Benjamin Church’s Decoy; British Brotherhood
+* Kanen’tó:kon | Memory: Sequence 10, Memory 2: Broken Trust | Location: Kanièn:keh Nation Territory, Kanièn:keh, Frontier | Associates: Connor Kenway; Kanièn:keh Nation
+* Daniel Cross | Memory: Sequence Present, Present: Abstergo | Location: Abstergo Industries, Vaticano District, Rome, Italy | Associates: Templar Order; Abstergo Industries
+* Warren Vidic | Memory: Sequence Present, Present: Abstergo | Location: Abstergo Industries, Vaticano District, Rome, Italy | Associates: Templar Order; Abstergo Industries
+* Nicholas Biddle “add” | Memory: add | Location: add | Associates: Templar Order
+* Haytham Kenway “Grand Master of the Colonies” | Memory: add | Location: Fort George, Military District, East District, New York | Associates: Connor Kenway; British Brotherhood (Formerly, Traitor); Templar Order
+* Ship Captain | Memory: add | Location: HMS Jersey, East River, New York | Associates: Templar Order
+* Charles Lee | Memory: add | Location: add | Associates: Templar Order
 
 ### Benedict Arnold DLC
-* British Spy | Memory: Sequence 10 - Benedict Arnold, Memory 4: Battle of Fort of West Point | Location: Fort of West Point, West Point, New York
+* British Spy | Memory: Sequence 10 - Benedict Arnold, Memory 4: Battle of Fort of West Point | Location: Fort of West Point, West Point, New York | Associates: British Continental Army
 
 ### The Tyranny of King Washington DLC
-* George Washington “King Washington” | Memory: add | Location: Star Fort, New York
+* George Washington “King Washington” | Memory: add | Location: Star Fort, New York | Associates: add
 
 ## Assassin’s Creed: Liberation
-* Jean-Jacques Blaise d’Abbadie “Gouverneur d’Abbadie” | Memory: Sequence 1, Memory 8: The Colony’s Good | Location: Governor’s Mansion, New Orleans
-* Baptiste “False Mackandal” | Memory: Sequence 2, Memory 6: Eve of Saint John | Location: The Bayou
-* Carlos Dominguez “Capitaín” | Memory: Sequence 3, Memory 7: Getting Ulloa’s Attention | Location: Mississippi River, New Orleans
-* Antonio de Ulloa “Gouverneur Ulloa” | Memory: Sequence 3, Memory 8: A Governor No More | Location: Bourbon Street, New Orleans
-* Camp Overseer | Memory: Sequence 4, Memory 4: The Company Man |Location: Chichen Itza, Yucatán Peninsula, Mexico
-* Rafael Joaquín de Ferrer “De Ferrer” | Memory: Sequence 4, Memory 6: The Secret of the Cenote | Location: Isu Temple, Chichen Itza, Yucatán Peninsula, Mexico
-* Diego Vázquez | Memory: Sequence 7, Memory 3: The Last Dance | Location: Plantation, New Orleans
-* Agaté | Memory: Sequence 9, Memory 2: Confronting Agaté | Location: Agaté’s Hideout, The Bayou
-* Madeleine de L’Isle “The Company Man” “Grand Master of New France” | Memory: Sequence 9, Memory 4: Erudito | Location: Saint Louis Cathedral, New Orleans
+* Jean-Jacques Blaise d’Abbadie “Gouverneur d’Abbadie” | Memory: Sequence 1, Memory 8: The Colony’s Good | Location: Governor’s Mansion, New Orleans | Associates: Templar Order
+* Baptiste “False Mackandal” | Memory: Sequence 2, Memory 6: Eve of Saint John | Location: The Bayou | Associates: Templar Order
+* Carlos Dominguez “Capitaín” | Memory: Sequence 3, Memory 7: Getting Ulloa’s Attention | Location: Mississippi River, New Orleans | Associates: Templar Order
+* Antonio de Ulloa “Gouverneur Ulloa” | Memory: Sequence 3, Memory 8: A Governor No More | Location: Bourbon Street, New Orleans | Associates: Templar Order
+* Camp Overseer | Memory: Sequence 4, Memory 4: The Company Man |Location: Chichen Itza, Yucatán Peninsula, Mexico | Associates: Templar Order
+* Rafael Joaquín de Ferrer “De Ferrer” | Memory: Sequence 4, Memory 6: The Secret of the Cenote | Location: Isu Temple, Chichen Itza, Yucatán Peninsula, Mexico | Associates: Templar Order
+* Diego Vázquez | Memory: Sequence 7, Memory 3: The Last Dance | Location: Plantation, New Orleans | Associates: Templar Order
+* Agaté | Memory: Sequence 9, Memory 2: Confronting Agaté | Location: Agaté’s Hideout, The Bayou | Associates: New France Brotherhood (Formerly, Traitor)
+* Madeleine de L’Isle “The Company Man” “Grand Master of New France” | Memory: Sequence 9, Memory 4: Erudito | Location: Saint Louis Cathedral, New Orleans | Associates: Templar Order
 
 ### A Different View DLC
-* George Davidson “Officer Davidson” | Memory: Sequence 8, Memory 1: Connor’s Way; Sequence 8, Memory 2: A Fool’s Errand | Location: Star Fort, New York
+* George Davidson “Officer Davidson” | Memory: Sequence 8, Memory 1: Connor’s Way; Sequence 8, Memory 2: A Fool’s Errand | Location: Star Fort, New York | Associates: British Continental Army; Templar Order
 
 ## Assassin’s Creed IV: Black Flag
 * Add
@@ -115,8 +115,8 @@ Add
 * Liam O’Brien | Memory: add | Location: add
 
 ## Assassin’s Creed: Unity
-* Jacques de Molay “Grand Master of France” | Memory: Sequence 0, Memory 1: Prologue | Location: Temple, Paris
-* Jacques de Molay’s Advisor “Maegester of Paris” | Memory: Sequence 0, Memory 1: Prologue | Location: Temple, Paris
+* Jacques de Molay “Grand Master of France” | Memory: Sequence 0, Memory 1: Prologue | Location: Temple, Paris | Associates: Templar Order
+* Jacques de Molay’s Advisor “Maegester of Paris” | Memory: Sequence 0, Memory 1: Prologue | Location: Temple, Paris | Associates: Templar Order
 * Geoffroy de Charny | Memory: add | Location: add
 * Germain | Memory: add | Location: add
 
@@ -136,7 +136,7 @@ Add
 * Zhang Yong | Memory: add | Location: add | Associates: Yong Dynasty
 
 ## Assassin’s Creed: Origins
-* Rudjek “The Heron” | Quest: The Heron’s Assassination | Location: Bent Pyramid of Snerferu, Siwa, Egypt | Associates: Order of the Ancients
+* Rudjek “The Heron” | Quest: The Heron’s Assassination | Location: Bent Pyramid of Snerferu, Siwa, Egypt | Associates: Order of the Ancients; Pharaoh
 * Medunamun “Oracle of Siwa” | Quest: The False Oracle | Location: Siwa | Associates: Order of the Ancients
 * Actaeon “Add” | add
 * Ktesos “Add” | add
@@ -148,21 +148,21 @@ Add
 * Pothinus “Add” | add
 * Flavius Metellus “The Lion” | Quest: The Final Weighing | Location: Roman Akropolis, Akropolis District, Cyrene, Kyrenaika, Libya | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
 * Lucius Septimius “The Jackal” | Quest: Fall of an Empire, Rise of Another | Location: Pompeii Theater, Antico District, Rome, Italy | Associates: Order of the Ancients; SPQR The Senate and People of Rome
-* Gaius Julius Caesar “The Snake” | Quest: Fall of an Empire, Rise of Another | Location: add | Associates: Order of Ancients; SPQR The Senate and the People of Rome; Queen Cleopatra of Egypt
+* Gaius Julius Caesar “The Snake” | Quest: Fall of an Empire, Rise of Another | Location: add | Associates: Order of Ancients; SPQR The Senate and the People of Rome; Queen Cleopatra of Egypt; Senator
 
 ### Secrets of the First Pyramids DLC
 * Add
 
 ### Ambush At Sea DLC
 * Gabiniani Fleet
-* Main Gabiniani Fleet |
+* Main Gabiniani Fleet
 
 ### The Hidden Ones DLC
 * Tacito “Add” | Quest: add | Location: add | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
 * Ptahmose “Add” | Quest: add | Location: add | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
 * Ampelius “Add” | Quest: add | Location: add | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
 * Gaius Julius Rufio “Add” | Quest: add | Location: add | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
-* Gamilat “Add” | Quest: add | Location: add | Associates: Order of the Ancients; SPQR The Senate and the People of Rome; The Hidden Ones (Formerly, Traitor)
+* Gamilat “Add” | Quest: add | Location: add | Associates: Order of the Ancients; SPQR The Senate and the People of Rome; The Sinai Hidden Ones (Formerly, Traitor)
 
 ### The Curse of the Pharaohs DLC
 * Nefertiti “Add” | Quest: add | Location: add | Associates: Order of the Ancients
