@@ -1,0 +1,339 @@
+# Main Game
+## Main Quests
+1. The Heron Assassination
+2. Homecoming
+3. The Oasis
+4. The False Oracle (Trophy: Prologue)
+5. May Amun Walk Beside You
+6. Aya (Trophy: add)
+7. Gennadios the Phylakitai
+8. End of The Snake
+9. Egypt’s Medjay
+10. The Scarab’s Sting
+11. The Scarab’s Lies
+12. Pompeius Magnus (Trophy: add)
+13. The Hyena
+14. The Lizard’s Mask
+15. The Lizard’s Face
+16. The Crocodile’s Scales
+17. The Crocodile’s Jaws
+18. Way of the Gabiniani
+19. Aya: Blade of the Goddess
+20. The Battle of the Nile
+21. The Aftermath
+22. The Final Weighing (Trophy: add)
+23. Last of the Medjay
+24. Fall of an Empire, Rise of Another
+25. Birth of the Creed (Trophy: The End)
+
+## Side Quests
+### SPECIAL
+1. A Gift from the Gods
+2. Incoming Threat
+3. Here Comes a New Challenger
+4. Phylakes’ Prey
+
+### SIWA
+1. Gear Up
+2. Family Reunion
+3. Water Rats
+4. Hideaway
+5. Striking the Anvil
+6. The Healer
+7. Prisoners in the Temple
+8. Bayek’s Promise
+
+### LAKE MAREOTIS
+1. Hidden Tax
+2. The Book of the Dead
+3. Ambush in the Temple
+4. Ulterior Votive
+5. Lady of Slaughter
+6. Birthright
+7. Taste of Her Sting
+
+### ALEXANDRIA
+1. The Accidental Philosopher
+2. The Last Bodyguard
+3. Higher Education
+4. Serapis Unites
+5. A Tithe By Any Other Name
+6. The Shifty Scribe
+7. The Odyssey
+8. Wrath of the Poets
+9. Symposiasts
+10. Phylakitai in the Eye
+11. Cat’s Cradle
+
+### KANOPOS
+1. Old Times
+2. Wild Ride
+3. Blue Hooligans
+4. The Weasel
+5. The Hungry River
+
+### HERAKLEION NOME
+1. Recon Work
+2. Loose Cargo
+3. Reunion
+4. Predator to Prey
+
+### SAP-MEH NOME
+1. In Protest
+2. Thick Skin
+3. Fair Trade
+
+### SAPI-RES NOME
+1. Informant Table
+2. Conflicts of Interest
+3. Smoke Over Water
+4. All Eyes on Us
+5. Lost Happiness
+6. Abuse of Power
+7. The Tax Master
+8. The Ostrich
+9. New Kid in Town
+10. Worker’s Lament
+11. The Old Library
+
+### GIZA
+1. The Planetarium
+2. Precious Bonds
+3. What’s Yours is Mine
+4. A Gift from the Gods
+
+### MEMPHIS
+1. A Dream of Ashes
+2. Blood in the Water
+3. Odor Most Foul
+4. Children of the Streets
+5. Taimhotep’s Song
+6. The Baker’s Dilemma
+7. Mortem Romanum
+
+### SAQQARA NOME
+1. Rites of Anubis
+2. First Blood
+3. When Night Falls
+4. A Rebel Alliance
+
+### ATEF-PEHU NOME
+1. The Matriarch
+
+### FAIYUM
+1. Murder in the Temple
+2. Feeding Faiyum
+3. Curse of the Wadjet
+4. Rebel Strike
+5. The Bride
+6. Sobek’s Gold
+7. Forging Siwa
+8. The Sickness
+9. Fires of Dionysias
+10. Demons in the Desert
+
+### FAIYUM OASIS
+1. The Champion
+2. The Man Beast
+3. Sobek’s Tears
+4. The Jaws of Sobek
+5. Bad Faith
+6. Shadya’s Rest
+7. Fighting for Faiyum
+
+### UAB NOME
+1. Seven Farmers (Trophy: Seven Farmers)
+
+### GREEN MOUNTAINS
+1. Unseeing Eyes
+2. One Bad Apple
+3. The Good Roman
+4. Playing with Fire
+5. Taking Liberty
+6. Halo of the Huntress
+7. Carpe Diem
+8. Shadows of Apollo
+
+### MARMARICA
+1. His Secret Service
+
+### KYRENAIKA
+1. The Flea of Cyrene
+2. The Lure of Glory
+3. The Mousetrap
+4. Founding Father
+5. Pax Romana
+6. Cat and Mouse
+7. Absolute Power
+8. Are You Not Entertained?
+9. The Smugglers of Cyrene
+10. Dead in the Water
+11. My Brother for a Horse
+12. Here Comes a New Challenger
+
+### ISOLATED DESERT
+1. Plight of the Rebels
+
+## Unmarked Quests
+1. Destroy Statue of King Ptolemy
+2. Defeat War Elephant
+
+## Event Quests
+1. Avenge a Fallen Assassin
+2. Nomad’s Bazaar
+3. Reda’s Daily Quest
+4. Antique Trafficking
+5. Bandit Raid
+6. Control Nuisance
+7. Gather Materials
+8. Lost and Found
+9. Missing Worker
+10. Stolen Goods
+11. Recover the Merchandise
+
+## Radiant Quests
+1. Help Civilians
+2. > Free Prisoners
+3. Predator Attack
+4. Rogue Attack
+5. Assist Rebels
+6. Roman Attack
+
+# DLCs
+## Secrets of the First Pyramids DLC (DLC01)
+### Main Quests - Secrets of the First Pyramids DLC
+1. Secrets of the First Pyramids
+
+### Side Quests - Secrets of the First Pyramids DLC
+None
+
+## Ambush At Sea DLC (DLC02)
+### Main Quests - Ambush At Sea DLC
+1. Ambush At Sea
+
+### Side Quests - Ambush At Sea DLC
+None
+
+## Trials of the Gods DLC (DLC03)
+### Main Quests - Trials of the Gods DLC
+1. Trial of Anubis
+2. Trial of Sobek
+3. Trial of Sekhmet
+
+### Side Quests - Trials of the Gods DLC
+None
+
+## Discovery Tour: Ancient Egypt DLC (DLC04)
+### Main Quests - Discovery Tour: Ancient Egypt DLC
+1. Introduction
+2. Add
+3. Add
+4. Add
+5. Add
+6. Add
+7. Add
+8. Add
+9. Add
+10. Add
+11. Add
+12. Outroduction
+
+### Side Quests - Discovery Tour: Ancient Egypt DLC
+None
+
+## The Hidden Ones DLC (DLC05)
+### Main Quests - The Hidden Ones DLC
+1. The Hidden Ones
+2. The Land of Turquoise
+3. Where the Slaves Die
+4. The Walls of the Ruler (Trophy: Walls of the Ruler)
+5. The Setting Sun (Trophy: Surgical Strikes)
+6. No Chains Too Thick
+7. Sic Semper Tyrannis
+8. The Greater Good (Trophy: The Greater Good)
+
+### Side Quests - The Hidden Ones DLC
+#### KLYSMA NOME
+1. Rise of Shaqilat
+2. Howls of the Dead
+3. The Ballad of Si-Mut and Gertha
+4. The Killer Shadow
+5. Shadows of the Scarab
+
+#### MADIAMA NOME
+1. Respect Thy Brother
+
+#### ARSINOE NOME
+1. Shards from a Star
+
+## Lights Among the Dunes DLC (DLC06)
+### Main Quests - Lights Among the Dunes DLC
+1. Lights Among the Dunes
+
+### Side Quests - Lights Among the Dunes DLC
+None
+
+## Horde Mode DLC (DLC07)
+### Main Quests - Horde Mode DLC
+1. Horde Mode
+
+### Side Quests - Horde Mode DLC
+None
+
+## The Curse of the Pharaohs DLC (DLC08)
+### Main Quests - The Curse of the Pharaohs DLC
+1. The Curse of the Pharaohs
+2. No Honor Amongst Thebes
+3. The Lady of Grace
+4. Cleansing Rite
+5. Something Rotten
+6. Soured Libations
+7. Aten Rising
+8. The Heretic
+9. Blood in the Water
+10. The King of Kings
+11. A Pharaoh’s Shadow
+12. A Pharaoh’s Heart and Name
+13. A Pharaoh’s Hemset
+14. A Pharaoh’s Ka
+
+### Side Quests - The Curse of the Pharaohs DLC
+#### THEBES
+1. The Theban Triad
+2. Master of the Secret Things
+3. Perchance to Dream
+
+#### THEBAN NECROPOLIS
+1. Burnt Offerings
+2. A Sister’s Vow
+3. Idol Hands
+4. Drowned Tools
+5. A Motherless Child
+6. Unfair Trade
+
+#### THEBES NOME
+1. Crocodile Tears
+2. National Treasures
+
+#### YEBU NOME
+1. Losers Weepers
+2. Fish Out Of Water
+3. Laid to Rest
+
+#### AARU
+1. Love or Duty
+
+#### ATEN
+1. Gods or Creed
+2. The Cat
+3. The Ibis
+4. The Hawk
+
+#### HEB SED
+1. Follower or Leader
+
+#### DUAT
+1. Shield or Blade
+2. A Necessary Evil
+3. Khepri’s Amulet
+4. The God’s Spark
