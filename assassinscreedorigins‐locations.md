@@ -6,12 +6,11 @@
 ### Rome
 #### Unknown District
 * Theatre of Pompey
-
-#### Antico District
-* The Senate of Rome
+* > Curio
 
 #### Pantheon District
-* Assassin Bureau
+* Assassin’s Bureau of The Hidden Ones
+* Cleopatra’s Villa
 
 ## Libya
 ### Paraitonion
@@ -251,8 +250,8 @@ City
 * Bayek of Siwa’s Tomb: add
 
 ### Ineb-Hedjet Nome
-* Old Cairo: Kerkasoros Outpost
 * Kerkasoros Outpost
+* > Real Life: Old Cairo
 * Kerkasoros (Village) (Fast Travel)
 * Plesionhudor Hideout
 * Hugros Crossing Watchtower
@@ -451,31 +450,47 @@ City
 * Mithidrates Roman Camp
 
 ## DLCs
-### Secrets of the First Pyramids DLC (DLC01)
+### Secrets of the First Pyramids DLC
+> DLC01
+
 * Add
 
-### Ambush At Sea DLC (DLC02)
+### Ambush At Sea DLC
+> DLC02
+
 #### Mediterranean Sea
 * Gulf of Egypt
 
-### Trials of the Gods DLC (DLC03)
+### Trials of the Gods DLC
+> DLC03
+
 * Trial of Anubis
 * Trial of Sobek
 * Trial of Sekhmet
 
-### Discovery Tour: Ancient Egypt (DLC04)
+### Discovery Tour: Ancient Egypt
+> DLC04
+
 * Opening Logo Cinematic Sequence
 
-### The Hidden Ones DLC (DLC05)
+### The Hidden Ones DLC
+> DLC05
+
 #### Sinai
 * Add
 
-### Lights Among the Dunes DLC (DLC06)
+### Lights Among the Dunes DLC
+> DLC06
+
 * Add
 
-### Horde Mode DLC (DLC07)
+### Horde Mode DLC
+> DLC07
+
 * Add
 
-### The Curse of the Pharaohs DLC (DLC08)
+### The Curse of the Pharaohs DLC
+> DLC08
+
 #### Valley of the Kings
 * Add
