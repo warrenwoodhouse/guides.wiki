@@ -3,32 +3,33 @@
 1. [The Heron Assassination](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90theheronassassination)
 2. [Homecoming](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90homecoming)
 3. [The Oasis](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90theoasis)
-4. [The False Oracle](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thefalseoracle) (Trophy: Prologue)
+4. [The False Oracle](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thefalseoracle) (Trophy: First Steps)
 5. [May Amun Walk Beside You](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90mayamunwalkbesideyou)
 6. [Present Day: Go get that Cyclosporine!](/warrenwoodhouse/guides/wiki/assassinscreedorigins%E2%80%90presentday%E2%80%90gogetthatcyclosporine)
-7. [Aya](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90aya) (Trophy: add)
+7. [Aya](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90aya) (Trophy: I’m Just Getting Started)
 8. [Gennadios the Phylakitai](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90gennadiosthephylakitai)
 9. [End of The Snake](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90endofthesnake)
 10. [Present Day: Aya’s here](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90presentday%E2%80%90ayashere)
 11. [Egypt’s Medjay](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90egyptsmedjay)
 12. [The Scarab’s Sting](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thescarabssting)
-13. [The Scarab’s Lies](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thescarabslies)
-14. [Pompeius Magnus](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90pompeiusmagnus) (Trophy: add)
-15. [The Hyena](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thehyena)
+13. [The Scarab’s Lies](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thescarabslies) (Trophy: The Scarab)
+14. [Pompeius Magnus](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90pompeiusmagnus) (Trophy: The Sea)
+15. [The Hyena](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thehyena) (Trophy: The Hyena)
 16. [The Lizard’s Mask](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thelizardsmask)
-17. [The Lizard’s Face](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thelizardsface)
-18. [The Crocodile’s Scales](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thecrocodilesscales)
-19. [The Crocodile’s Jaws](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thecrocodilesjaws)
-20. [Present Day: Fuck you, Abstergo](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90presentday%E2%80%90fuckyouabstergo)
-21. [Way of the Gabiniani](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90wayofthegabiniani)
-22. [Aya: Blade of the Goddess](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90ayabladeofthegoddess)
-23. [The Battle of the Nile](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thebattleofthenile)
-24. [The Aftermath](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90theaftermath)
-25. [The Final Weighing](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thefinalweighing) (Trophy: add)
-26. [Last of the Medjay](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90lastofthemedjay)
-27. [Present Day: That doesn’t mean I’m on your side](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90presentday%E2%80%90thatdoesntmeanimonyourside)
-28. [Fall of an Empire, Rise of Another](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90fallofanempireriseofanother)
-29. [Birth of the Creed](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90birthofthecreed) (Trophy: The End)
+17. [The Lizard’s Face](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thelizardsface) (Trophy: The Lizard)
+18. [Dream Sequence](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90dreamsequence) (Trophy: Wake Up!)
+19. [The Crocodile’s Scales](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thecrocodilesscales)
+20. [The Crocodile’s Jaws](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thecrocodilesjaws) (Trophy: The Crocodile)
+21. [Present Day: Fuck you, Abstergo](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90presentday%E2%80%90fuckyouabstergo)
+22. [Way of the Gabiniani](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90wayofthegabiniani)
+23. [Aya: Blade of the Goddess](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90ayabladeofthegoddess)
+24. [The Battle of the Nile](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thebattleofthenile)
+25. [The Aftermath](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90theaftermath) (Trophy: The Siege)
+26. [The Final Weighing](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thefinalweighing) (Trophy: Almost There!)
+27. [Last of the Medjay](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90lastofthemedjay)
+28. [Present Day: That doesn’t mean I’m on your side](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90presentday%E2%80%90thatdoesntmeanimonyourside)
+29. [Fall of an Empire, Rise of Another](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90fallofanempireriseofanother)
+30. [Birth of the Creed](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90birthofthecreed) (Trophy: The End)
 
 ## Side Quests
 ### Special
@@ -180,8 +181,8 @@
 1. Plight of the Rebels
 
 ## Unmarked Quests
-1. Destroy Statue of King Ptolemy
-2. Defeat War Elephant
+1. Destroy Statues of King Ptolemy
+2. Ultimate Challenge (Trophy: The Harder They Fall)
 
 ## Event Quests
 1. Avenge a Fallen Assassin
