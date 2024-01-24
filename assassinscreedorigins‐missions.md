@@ -27,7 +27,7 @@
 25. [The Aftermath](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90theaftermath) (Trophy: The Siege)
 26. [The Final Weighing](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thefinalweighing) (Trophy: Almost There!)
 27. [Last of the Medjay](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90lastofthemedjay)
-28. [Present Day 4](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90presentday4) (Also Known As: Present Day: That doesn’t mean I’m on your side)
+28. [Present Day: Rebirth](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90presentday%E2%80%90rebirth)
 29. [Fall of an Empire, Rise of Another](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90fallofanempireriseofanother)
 30. [Birth of the Creed](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90birthofthecreed) (Trophy: The End)
 
