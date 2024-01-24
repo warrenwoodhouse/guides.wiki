@@ -14,10 +14,10 @@
 12. [The Scarab’s Sting](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thescarabssting)
 13. [The Scarab’s Lies](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thescarabslies) (Trophy: The Scarab)
 14. [Pompeius Magnus](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90pompeiusmagnus) (Trophy: The Sea)
-15. [The Hyena](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thehyena) (Trophy: The Hyena)
-16. [The Lizard’s Mask](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thelizardsmask)
-17. [The Lizard’s Face](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thelizardsface) (Trophy: The Lizard)
-18. [Dream Sequence](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90dreamsequence) (Trophy: Wake Up!)
+15. [Dream Sequence](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90dreamsequence) (Trophy: Wake Up!)
+16. [The Hyena](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thehyena) (Trophy: The Hyena)
+17. [The Lizard’s Mask](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thelizardsmask)
+18. [The Lizard’s Face](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thelizardsface) (Trophy: The Lizard)
 19. [The Crocodile’s Scales](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thecrocodilesscales)
 20. [The Crocodile’s Jaws](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90thecrocodilesjaws) (Trophy: The Crocodile)
 21. [Present Day: Fuck you, Abstergo](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90presentday%E2%80%90fuckyouabstergo)
@@ -33,10 +33,10 @@
 
 ## Side Quests
 ### Special
-1. A Gift from the Gods
-2. Incoming Threat
-3. Here Comes a New Challenger
-4. Phylakes’ Prey
+1. [A Gift from the Gods](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90agiftfromthegods)
+2. [Incoming Threat](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90incomingthreat)
+3. [Here Comes a New Challenger](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90herecomesanewchallenger)
+4. [Phylakes’ Prey](/warrenwoodhouse/guides/wiki/asassinscreedorigins%E2%80%90phylakesprey)
 
 ### Siwa
 1. Gear Up
@@ -102,7 +102,6 @@
 11. The Old Library
 
 ### Giza
-1. The Planetarium
 2. Precious Bonds
 3. What’s Yours is Mine
 4. A Gift from the Gods
@@ -183,6 +182,11 @@
 ## Unmarked Quests
 1. Destroy Statues of King Ptolemy
 2. Ultimate Challenge (Trophy: The Harder They Fall)
+3. Hidden Secret (Trophy: Stargazer)
+4. Defeat all Ship Captains (Trophy: Where’s My Black Flag?)
+5. Words of Wisdom (Trophy: Words of Wisdom)
+6. Underwater Locations (Trophy: Master Diver)
+7. Locations (Trophy: Old Habits)
 
 ## Event Quests
 1. Avenge a Fallen Assassin
