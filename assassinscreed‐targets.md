@@ -154,11 +154,11 @@ Add
 * Add
 
 ### Ambush At Sea DLC
-* Gabiniani Fleet
-* Main Gabiniani Fleet
+* Gabiniani Fleet | Quest: Ambush At Sea | Location: Gulf of Egypt, Mediterranean Sea | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
+* Main Gabiniani Fleet | Quest: Ambush At Sea | Location: Gulf of Egypt, Mediterranean Sea | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
 
 ### The Hidden Ones DLC
-* Tacito “Add” | Quest: add | Location: add | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
+* Tacito “The Executioner” | Quest: Where the Slaves Die | Location: Operum Tuorum Gemmam Castra, Klysma Nome, Sinai | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
 * Ptahmose “Add” | Quest: add | Location: add | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
 * Ampelius “Add” | Quest: add | Location: add | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
 * Gaius Julius Rufio “Add” | Quest: add | Location: add | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
