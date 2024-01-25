@@ -3,21 +3,21 @@ This is a list of Gear that is already selected during the main story quests. In
 # Main Game
 ## Main Game - Ranged
 ### Ranged - Act 1
-* > A: Combat Bow
-* > B: None
+* > A: Unarmed
+* > B: Unarmed
 
 ### Ranged - Act 2
-* > A: Desert Companion
-* > B: Combat Bow
+* > A: Combat Bow
+* > B: Unarmed
 
 ## Main Game - Melee
 ### Melee - Act 1
 * > A: Bronze Sword
-* > B: None
+* > B: Unarmed
 
 ### Melee - Act 2
 * > A: Bronze Sword
-* > B: Senae Khopesh
+* > B: Unarmed
 
 ## Main Game - Outfit
 ### Outfit - Act 1
@@ -112,7 +112,11 @@ N/A
 
 ### Mount - The Hidden Ones DLC
 * > Mount 1: Wanderer
-* > Mount 2: add
+* > Mount 2: Wanderer
+
+### Shield - The Hidden Ones DLC
+* > Shield 1: Medjay Shield
+* > Shield 2: Hidden One Shield
 
 ## Lights Among the Dunes DLC
 > DLC06
@@ -138,3 +142,11 @@ N/A
 ### Outfit - The Curse of the Pharaohs DLC
 * > Outfit 1: Bayek’s Outfit
 * > Outfit 2: add
+
+### Mount - The Curse of the Pharaohs DLC
+* > Mount 1: add
+* > Mount 2: add
+
+### Shield - The Curse of the Pharaohs DLC
+* > Shield 1: add
+* > Shield 2: add
