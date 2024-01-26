@@ -203,13 +203,13 @@
 
 ## Radiant Quests
 1. Help Civilians
-1.1. > Free Prisoners
-1.2. > Predator Attack
-1.3. > Rogue Attack
+* > Free Prisoners
+* > Predator Attack
+* > Rogue Attack
 2. Assist Rebels
 3. Roman Attack
 4. Bandit Attack
-4.1. > Eliminate Bandits
+* > Eliminate Bandits
 
 ## Stone Circles
 1. Amun
