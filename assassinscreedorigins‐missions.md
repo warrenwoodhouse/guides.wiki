@@ -192,14 +192,14 @@
 1. Avenge a Fallen Assassin
 2. Nomad’s Bazaar
 3. Reda’s Daily Quest
-4. Antique Trafficking
-5. Bandit Raid
-6. Control Nuisance
-7. Gather Materials
-8. Lost and Found
-9. Missing Worker
-10. Stolen Goods
-11. Recover the Merchandise
+* > Antique Trafficking
+* > Bandit Raid
+* > Control Nuisance
+* > Gather Materials
+* > Lost and Found
+* > Missing Worker
+* > Stolen Goods
+* > Recover the Merchandise
 
 ## Radiant Quests
 1. Help Civilians
@@ -249,9 +249,9 @@ None
 > DLC03
 
 ### Main Quests - Trials of the Gods DLC
-1. Trial of Anubis
-2. Trial of Sobek
-3. Trial of Sekhmet
+1. [Trial of Anubis](/warrenwoodhouse/guides/wiki/assassinscreedorigins%E2%80%90trialofanubis)
+2. [Trial of Sobek](/warrenwoodhouse/guides/wiki/assassinscreedorigins%E2%80%90trialofsobek)
+3. [Trial of Sekhmet](/warrenwoodhouse/guides/wiki/assassinscreedorigins%E2%80%90trialofsekhmet)
 
 ### Side Quests - Trials of the Gods DLC
 None
@@ -295,7 +295,7 @@ None
 2. Howls of the Dead
 3. The Ballad of Si-Mut and Gertha
 4. The Killer Shadow
-5. Shadows of the Scarab
+5. Shadows of the Scarab (Trophy: New Recruits)
 
 #### Madiama Nome
 1. Respect Thy Brother
