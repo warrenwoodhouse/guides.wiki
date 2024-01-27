@@ -151,20 +151,50 @@ Add
 * Gaius Julius Caesar “The Snake” | Quest: Fall of an Empire, Rise of Another | Location: add | Associates: Order of Ancients; SPQR The Senate and the People of Rome; Queen Cleopatra of Egypt; Senator
 
 ### Secrets of the First Pyramids DLC
+* > DLC01
+
 * Add
 
 ### Ambush At Sea DLC
+* > DLC02
+
 * Gabiniani Fleet | Quest: Ambush At Sea | Location: Gulf of Egypt, Mediterranean Sea | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
 * Main Gabiniani Fleet | Quest: Ambush At Sea | Location: Gulf of Egypt, Mediterranean Sea | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
 
+### Trials of the Gods DLC
+* > DLC03
+
+* Anubis | Quest: Trial of Anubis | Location: Great Sand Sea, Egypt | Associates: N/A
+* Sobek | Quest: Trial of Sobek | Location: add | Associates: N/A
+* Sekhmet | Quest: Trial of Sekhmet | Location: add | Associates: N/A
+
+### Discovery Tour: Ancient Egypt DLC
+* > DLC04
+
+None
+
 ### The Hidden Ones DLC
-* Tacito “The Executioner” | Quest: Where the Slaves Die | Location: Operum Tuorum Gemmam Castra, Klysma Nome, Sinai | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
+* > DLC05
+
+* Legatus Tacito “The Executioner” | Quest: Where the Slaves Die | Location: Operum Tuorum Gemmam Castra, Klysma Nome, Sinai | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
+* Ampelius “The Administrator” | Quest: The Walls of the Ruler | Location: Walls-of-the-Ruler, Madiama Nome, Sinai | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
 * Ptahmose “Add” | Quest: add | Location: add | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
-* Ampelius “Add” | Quest: add | Location: add | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
 * Gaius Julius Rufio “Add” | Quest: add | Location: add | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
 * Gamilat “Add” | Quest: add | Location: add | Associates: Order of the Ancients; SPQR The Senate and the People of Rome; The Sinai Hidden Ones (Formerly, Traitor)
 
+### Lights Among the Dunes DLC
+* > DLC06
+
+* Add
+
+### Horde Mode DLC
+* > DLC07
+
+* Add
+
 ### The Curse of the Pharaohs DLC
+* > DLC08
+
 * Nefertiti “Add” | Quest: add | Location: add | Associates: Order of the Ancients
 * Akhenaten “Add” | Quest: add | Location: add | Associates: Order of the Ancients; Pharaoh
 * Ramesses II “Add” | Quest: add | Location: add | Associates: Order of the Ancients; Pharaoh
@@ -177,12 +207,21 @@ Add
 * Medusa | Quest: add | Location: add | Associates: add
 
 ### Legacy of the First Blade DLC
+* > DLC01
+
 * Darius | Quest: Episode 1 | Location: Makedonia | Associates: Order of the Hunters
 * Achaia | Quest: Episode 2 | Location: add | Associates: Order of the Storm
 * Messenia | Quest: Episode 3 | Location: add | Associates: Order of Dominion
 
-### The Fate of Atlantis
+### The Fate of Atlantis DLC
+* > DLC02
+
 * Cerberos | Quest: Episode 2 | Location: Tartaros | Associates: Order of the Fallen
+
+### Lost Tales from Greece DLC
+* > DLC03
+
+* Add
 
 ## Assassin’s Creed: Valhalla
 * Kjotve the Cruel “Leader of the Wolf Clan” | Quest: add | Location: add | Associates: Order of the Ancients; Wolf Clan
@@ -207,31 +246,49 @@ Add
 * Alfred the Great “King of Wessex” “Poor Fellow Soldier of Christ” “Grand Maegester of the Order of the Ancients” | Quest: add | Location: add | Associates: Order of the Ancients
 * Layla Hassan “Heir of Memories” | Quest: add | Location: add | Associates: add
 
-### Wrath of the Druids DLC
-* St. Patrick | Quest: add | Location: add | Associates: Order of the Ancients
+### The Way of the Berserker DLC
+* > DLC01
 
-### The Siege of Paris DLC
-* Add
-
-### Dawn of Ragnarök DLC
 * Add
 
 ### River Raids DLC
+* > DLC02
+
 None
 
-### The Way of the Berserker DLC
+## Wrath of the Druids DLC
+* > DLC03
+
+* St. Patrick | Quest: add | Location: add | Associates: Order of the Ancients
+
+### The Siege of Paris DLC
+* > DLC04
+
+* Add
+
+### Dawn of Ragnarök DLC
+> DLC05
+
 * Add
 
 ### Geirmund’s Saga DLC
+* > DLC06
+
 * Add
 
 ### Song of Glory DLC
+* > DLC07
+
 * Add
 
 ### Shared History DLC
+* > DLC08
+
 * Al-Si'la “Add” | Quest: add | Location: add | Associates: Order of the Ancients
 
 ### Crossover Stories DLC
+* > DLC09
+
 * Add
 
 ## Assassin’s Creed: Mirage
@@ -251,7 +308,7 @@ None
 # Films
 ## Assassin’s Creed: Lineage (2009)
 * Add | Chapter: Part II | Location: add, Florence, Italy
-* Uberto Alberti “Gonfaloniere” | Chapter: Part II | Location: add, Florence, Italy
+* Add | Chapter: Part II | Location: add, Florence, Italy
 
 ## Assassin’s Creed: Ascendance (2010)
 * Cesare Borgia | Chapter: Chapter 1 | Location: Foro Romano, Antico District, Rome, Italy
