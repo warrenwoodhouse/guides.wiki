@@ -4,18 +4,15 @@
 * Tyrrhenian Sea
 
 ### Rome
-#### Unknown District
-* Theatre of Pompey
-* > Curio
-
 #### Pantheon District
-* Assassin’s Bureau of The Hidden Ones
+* Hidden Ones Bureau of Rome
+* Theatre of Pompey
+* > Curia
+
+#### Outskirts of Rome
 * Cleopatra’s Villa
 
 ## Libya
-### Paraitonion
-* Add
-
 ### Mesogeios Sea
 * West Mediterranean Trireme
 
@@ -59,10 +56,13 @@ City
 ### Green Mountains
 * Add
 
+## Egypt
+### Paraitonion
+* Add
+
 ### Libue
 * Add
 
-## Egypt
 ### Great Green Sea
 * East Mediterranean Trireme
 * Ahment Anchorage
@@ -95,7 +95,7 @@ City
 * Narrow Crevice
 * Sarapeion (Fast Travel)
 * Add
-* Assassin’s Hideout (unmarked)
+* Den of Alexandria (unmarked)
 * Great Bathhouse (unmarked)
 
 ### Lake Mareotis
@@ -247,7 +247,7 @@ City
 * Siwa (City)
 
 ### Qattara Depression
-* Bayek of Siwa’s Tomb: add
+* Hotep’s Cavern (Also Known As: Bayek of Siwa’s Tomb)
 
 ### Ineb-Hedjet Nome
 * Kerkasoros Outpost
@@ -275,7 +275,7 @@ City
 
 * Memphis
 * Nile River
-* Assassin’s Bureau of The Hidden Ones
+* Hidden Ones Bureau of Memphis
 
 ### Saqqara Nome
 * Saqqara Necropolis
@@ -477,7 +477,42 @@ City
 > DLC05
 
 #### Sinai
+##### Klysma Nome
+* Klysma Quarry
+* Ferry Dock
+* Seshat’s Grotto
+* Way of Horus
+* > This road is located next to the Walls-of-the-Ruler and the Viewpoint next to it
+
+##### Madiama Nome
+* 60. Madiama Nome Viewpoint 1
+* Walls-of-the-Ruler
+* Lake Anubis
+* Way of Horus
+* > This road is located next to the Walls-of-the-Ruler and the Viewpoint next to it
+
+##### Arsione Nome
+* Arsione
+
+#### Viewpoints - The Hidden Ones DLC
+* 59. Klysma Nome Viewpoint 1
+* 60. Madiama Nome Viewpoint 1
+
+#### Roman Sites - The Hidden Ones DLC
+* Operum Tuorum Gemmam Castra
+* Walls-of-the-Ruler
+* Fort Castra
+
+#### Align the Stars - The Hidden Ones DLC
+* Ankh
+* Sobek
+
+#### Papyrus - The Hidden Ones DLC
 * Add
+
+#### Shadows of the Scarab - The Hidden Ones DLC
+* Shadow of the North
+* Shadow of the South
 
 ### Lights Among the Dunes DLC
 > DLC06
