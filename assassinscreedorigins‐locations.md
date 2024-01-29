@@ -1,16 +1,19 @@
 # Main Game
 ## Italy
 ### Tyrrhenian Sea
-* Tyrrhenian Sea
+* Tyrrhenian Sea (unmarked)
 
 ### Rome
+City
+
+* Rome (unmarked) (Also Known As: The Eternal City)
 #### Pantheon District
-* Hidden Ones Bureau of Rome
-* Theatre of Pompey
-* > Curia
+* Hidden Ones Bureau of Rome (unmarked)
+* Theatre of Pompey (unmarked)
+* > Curia (unmarked)
 
 #### Outskirts of Rome
-* Cleopatra’s Villa
+* Cleopatra’s Villa (unmarked)
 
 ## Libya
 ### Mesogeios Sea
@@ -18,7 +21,7 @@
 
 ### Kyrenaika
 * Apollonia
-* Lighthouse of Apollonia (Fast Travel)
+* Lighthouse of Apollonia (unmarked) (Viewpoint) (Fast Travel)
 * Apollonia Fields
 * Apollonia Roman Barracks
 * Silphion Farm
@@ -30,25 +33,25 @@ City
 
 * Akropolis District
 * > Roman Akropolis
-* > Cyrene Symposium
+* > Cyrene Symposium (unmarked)
 * > Apollonion of Cyrene (Temple of Apollo)
 * > Tomb of Battos
 * Agora District
-* > Temple of Nike
-* > Cyrene Agora
-* Apollonia Street
-* > Cyrene Bathhouse
+* > Temple of Nike (unmarked)
+* > Cyrene Agora (unmarked)
+* Apollonia Street (unmarked)
+* > Cyrene Bathhouse (unmarked)
 * > Cyrene Barracks
-* > North Gate
-* Main Street
-* > Diocles’ House
-* > Cyrene Arena (Gladiator Arena)
-* > Main Gate
+* > North Gate (unmarked)
+* Main Street (unmarked)
+* > Diocles’ House (unmarked)
+* > Cyrene Arena (Gladiator Arena) (Fast Travel)
+* > Main Gate (unmarked)
 * > Temple of Zeus (Fast Travel)
 * Craftsmen District
-* > Tavern
-* > Brothel
-* > South Gate
+* > Tavern (unmarked)
+* > Brothel (unmarked)
+* > South Gate (unmarked)
 
 ### Marmarica
 * Add
@@ -70,13 +73,13 @@ City
 ### Alexandria
 City
 
-* Pharos Island
+* Pharos Island (unmarked)
 * > Pharos Garrison
-* > Great Lighthouse (Fast Travel)
+* > Great Lighthouse (Viewpoint) (Fast Travel)
 * > Iseion
 * > Pharos Beach (unmarked)
-* Pharos Bay Island
-* Pharos Bay
+* Pharos Bay Island (unmarked)
+* Pharos Bay (unmarked)
 * Kibotos Arsenal
 * Emporion Berthed Trireme
 * Great Library
@@ -105,17 +108,17 @@ City
 * Dead Men Tell No Tales (Fast Travel)
 * Adexios Naftis Shipwreck
 * Hippopotamus Lair
-* Lost Crypt (Fast Travel)
+* Lost Crypt (Viewpoint) (Fast Travel)
 * South Mareotis Trireme
 * Crocodile Lair
-* Temple of Sekhmet in Yamu (Village) (Fast Travel)
+* Temple of Sekhmet in Yamu (Also Known As: Yamu) (Village) (Fast Travel)
 * Hypostyle Hall (Fast Travel)
 * Vulture Lair
 * Hippopotamus Lair
 * Lakeside Villa Outpost
 * Anoia Cave
 * Abandoned Temple Hideout
-* Unnamed (Fast Travel)
+* Viewpoint NUM (Fast Travel)
 
 ### Kanopos Nome
 * Eastern Canopic Gate (unmarked)
@@ -135,16 +138,16 @@ City
 * Kanopos (Village) (Fast Travel)
 * Crocodile Lair
 * Menelaite Trireme
-* Kanopos Lighthouse (Fast Travel)
+* Kanopos Lighthouse (Viewpoint) (unmarked) (Fast Travel)
 
 ### Herakleion Nome
 * Irsu’s Huts
 * Lah Hideout
 * Camp Nisi
-* Nisi Lighthouse (Fast Travel)
-* Nile Delta
-* Nile River
-* Herakleion River
+* Nisi Lighthouse (Viewpoint) (unmarked) (Fast Travel)
+* Nile Delta (unmarked)
+* Nile River (unmarked)
+* Herakleion River (unmarked)
 * Liontari Debacle
 * Sap-Meh Anchorage
 * Wdj-ur Wreck
@@ -498,6 +501,7 @@ City
 * Praying Hands (unmarked)
 * Necropolis Road (unmarked)
 * Necropolis
+* Sunken Quarry (unmarked)
 
 ##### Madiama Nome
 * Viewpoint 60 (Fast Travel)
@@ -505,7 +509,11 @@ City
 * Lake Anubis
 * Way of Horus
 * > This road is located next to the Walls-of-the-Ruler and the Viewpoint next to it
-* Unvisited
+* Viewpoint 61 (Fast Travel)
+* Cave of Ur’in (Si-Mut’s House)
+* Vulture Lair
+* Shur Quarry
+* Hyena Lair
 * Unvisited
 * Unvisited
 * Unvisited
@@ -537,6 +545,7 @@ City
 #### Viewpoints - The Hidden Ones DLC
 * Viewpoint 59
 * Viewpoint 60
+* Viewpoint 61
 
 #### Roman Sites - The Hidden Ones DLC
 * Operum Tuorum Gemmam Castra
@@ -549,6 +558,7 @@ City
 
 #### Papyrus - The Hidden Ones DLC
 * Stealthy Shrub Papyrus
+* Lost Cause Papyrus
 
 #### Shadows of the Scarab - The Hidden Ones DLC
 * Shadow of the North
