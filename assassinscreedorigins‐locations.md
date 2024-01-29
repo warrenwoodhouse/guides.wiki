@@ -528,8 +528,9 @@ City
 * Fort Castra
 * Viewpoint 62
 * Temple of Thoth
-* Unvisited
-* Unvisited
+* Faucibus Amenmesse
+* Forgotten Ruin
+* Forgotten Cove (unmarked)
 * Unvisited
 * Unvisited
 * Unvisited
