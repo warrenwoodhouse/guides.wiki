@@ -491,8 +491,8 @@ City
 * The Hidden Ones Bureau in Sinai (Hidden Ones Bureau) (Fast Travel)
 * Viewpoint 59 (Fast Travel)
 * Operum Tuorum Gemmam Castra
-* Unvisited
-* Unvisited
+* Underwater Quarry (Also Known As: Sunken Quarry)
+* Reaver’s Canyon
 * Unvisited
 * Unvisited
 * Unvisited
@@ -501,7 +501,6 @@ City
 * Praying Hands (unmarked)
 * Necropolis Road (unmarked)
 * Necropolis
-* Sunken Quarry (unmarked)
 
 ##### Madiama Nome
 * Viewpoint 60 (Fast Travel)
@@ -527,7 +526,8 @@ City
 ##### Arsione Nome
 * Arsione (Village) (Fast Travel)
 * Fort Castra
-* Unvisited
+* Viewpoint 62
+* Temple of Thoth
 * Unvisited
 * Unvisited
 * Unvisited
@@ -542,10 +542,17 @@ City
 * Unvisited
 * Unvisited
 
+##### Red Sea - The Hidden Ones DLC
+* Red Sea
+* Unvisited
+* Klysma Trireme
+* Unvisited
+
 #### Viewpoints - The Hidden Ones DLC
 * Viewpoint 59
 * Viewpoint 60
 * Viewpoint 61
+* Viewpoint 62
 
 #### Roman Sites - The Hidden Ones DLC
 * Operum Tuorum Gemmam Castra
