@@ -290,6 +290,19 @@ None
 8. The Greater Good (Trophy: The Greater Good)
 
 ### Side Quests - The Hidden Ones DLC
+#### Chronological Order - Side Quests - The Hidden Ones DLC
+Side Quests in order relating to the Main DLC Quests.
+
+1. Rise of Shaqilat
+2. Respect Thy Brother
+3. Howls of the Dead
+4. The Ballad of Si-Mut and Gertha
+5. The Killer Shadow
+6. Shards from a Star
+7. Stone Circles
+8. Papyrus
+9. Shadows of the Scarab (Trophy: New Recruits)
+
 #### Klysma Nome
 1. Rise of Shaqilat
 2. Howls of the Dead
@@ -306,6 +319,10 @@ None
 #### Stone Circles - The Hidden Ones DLC
 1. Ankh
 2. Sobek
+
+#### Papyrus - The Hidden Ones DLC
+1. Stealthy Shrub
+2. Lost Cause
 
 ## Lights Among the Dunes DLC
 > DLC06
