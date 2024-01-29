@@ -478,25 +478,65 @@ City
 
 #### Sinai
 ##### Klysma Nome
-* Klysma Quarry
+* Klysma Quarry (Village) (Fast Travel)
 * Ferry Dock
 * Seshat’s Grotto
 * Way of Horus
 * > This road is located next to the Walls-of-the-Ruler and the Viewpoint next to it
+* Klysma Oil Cache
+* Underground Outpost
+* The Hidden Ones Bureau in Sinai (Hidden Ones Bureau) (Fast Travel)
+* Viewpoint 59 (Fast Travel)
+* Operum Tuorum Gemmam Castra
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Paratiritirio
+* > Stealthy Shrub Papyrus
+* Praying Hands (unmarked)
+* Necropolis Road (unmarked)
+* Necropolis
 
 ##### Madiama Nome
-* 60. Madiama Nome Viewpoint 1
+* Viewpoint 60 (Fast Travel)
 * Walls-of-the-Ruler
 * Lake Anubis
 * Way of Horus
 * > This road is located next to the Walls-of-the-Ruler and the Viewpoint next to it
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
 
 ##### Arsione Nome
-* Arsione
+* Arsione (Village) (Fast Travel)
+* Fort Castra
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
 
 #### Viewpoints - The Hidden Ones DLC
-* 59. Klysma Nome Viewpoint 1
-* 60. Madiama Nome Viewpoint 1
+* Viewpoint 59
+* Viewpoint 60
 
 #### Roman Sites - The Hidden Ones DLC
 * Operum Tuorum Gemmam Castra
@@ -504,11 +544,11 @@ City
 * Fort Castra
 
 #### Align the Stars - The Hidden Ones DLC
-* Ankh
-* Sobek
+* Ankh Stone Circle
+* Sobek Stone Circle
 
 #### Papyrus - The Hidden Ones DLC
-* Add
+* Stealthy Shrub Papyrus
 
 #### Shadows of the Scarab - The Hidden Ones DLC
 * Shadow of the North
