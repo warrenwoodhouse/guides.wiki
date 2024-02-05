@@ -178,6 +178,7 @@ None
 
 * Legatus Tacito “The Executioner” | Quest: Where the Slaves Die | Location: Operum Tuorum Gemmam Castra, Klysma Nome, Sinai | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
 * Ampelius “The Administrator” | Quest: The Walls of the Ruler | Location: Walls-of-the-Ruler, Madiama Nome, Sinai | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
+* Harwa | Quest: The Killer Shadow | Location: Fort Clostra, Arsinoe Nome, Sinai | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
 * Ptahmose “The Mason” | Quest: The Setting Sun | Location: Vilicus Castra, Arsinoe, Arsinoe Nome, Sinai | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
 * Gaius Julius Rufio “The Leader” | Quest: Sic Semper Tyrannis | Location: General Rufio’s Fleet (unmarked), Gulf of Arsinoe, Red Sea, Sinai | Associates: Order of the Ancients; SPQR The Senate and the People of Rome
 * Gamilat “Add” | Quest: The Greater Good | Location: add | Associates: Order of the Ancients; SPQR The Senate and the People of Rome; The Sinai Hidden Ones (Formerly a member of The Hidden Ones; A Traitor to The Hidden Ones)
