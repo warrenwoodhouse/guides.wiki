@@ -4,7 +4,7 @@
 * Tyrrhenian Sea (unmarked)
 
 ### Rome
-City
+<sub>City</sub>
 
 * Rome (unmarked) (Also Known As: The Eternal City)
 #### Pantheon District
@@ -21,7 +21,7 @@ City
 
 ### Kyrenaika
 * Apollonia
-Village
+<sub>Village</sub>
 
 * > Harbor District
 * >> Lighthouse of Apollonia (unmarked) (Viewpoint) (Fast Travel)
@@ -34,7 +34,7 @@ Village
 * Thibron Expedition Shipwreck
 
 #### Cyrene
-City
+<sub>City</sub>
 
 * Akropolis District
 * > Roman Akropolis (Temple of Mars)
@@ -82,7 +82,7 @@ City
 
 ### Green Mountains
 * Balagrae
-Village
+<sub>Village</sub>
 
 * > Praxilla’s Clinic (unmarked)
 * > Balagrae Roman Barracks
@@ -138,7 +138,7 @@ Village
 * Ahment Anchorage
 
 ### Alexandria
-City
+<sub>City</sub>
 
 * Pharos Island (unmarked)
 * > Pharos Garrison
@@ -172,20 +172,26 @@ City
 * North Mareotis Trireme
 * Mareia Anchorage
 * Sunken Desmoterion Ship
-* Dead Men Tell No Tales (Fast Travel)
+* Dead Men Tell No Tales
+* > Viewpoint 1 of 3 (Fast Travel)
 * Adexios Naftis Shipwreck
 * Hippopotamus Lair
-* Lost Crypt (Viewpoint) (Fast Travel)
+* Lost Crypt
+* > Viewpoint 2 of 3 (Fast Travel)
 * South Mareotis Trireme
 * Crocodile Lair
-* Temple of Sekhmet in Yamu (Also Known As: Yamu) (Village) (Fast Travel)
-* Hypostyle Hall (Fast Travel)
 * Vulture Lair
 * Hippopotamus Lair
 * Lakeside Villa Outpost
 * Anoia Cave
 * Abandoned Temple Hideout
-* Viewpoint NUM (Fast Travel)
+
+* Yamu
+<sub>Village</sub>
+
+* > Temple of Sekhmet in Yamu (Fast Travel)
+* > Hypostyle Hall (Fast Travel)
+* Viewpoint 3 of 3 (Fast Travel)
 
 ### Kanopos Nome
 * Eastern Canopic Gate (unmarked)
