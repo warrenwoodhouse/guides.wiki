@@ -21,15 +21,17 @@ City
 
 ### Kyrenaika
 * Apollonia
-** Harbor District
-* > Lighthouse of Apollonia (unmarked) (Viewpoint) (Fast Travel)
-* > Apollonia Fields
-* > Apollonia Roman Barracks
-* > Silphion Farm
-* > Sunken Shrine of Aristoteles
-* > Thibron Expedition Shipwreck
-** Agora District
-* > Apollonia Agora (unmarked)
+Village
+
+* > Harbor District
+* >> Lighthouse of Apollonia (unmarked) (Viewpoint) (Fast Travel)
+* >> Apollonia Fields
+* >> Apollonia Roman Barracks
+* > Agora District
+* >> Apollonia Agora (unmarked)
+* Silphion Farm
+* Sunken Shrine of Aristoteles
+* Thibron Expedition Shipwreck
 
 #### Cyrene
 City
@@ -79,14 +81,57 @@ City
 * Unvisited
 
 ### Green Mountains
-* Add
+* Balagrae
+Village
+
+* > Praxilla’s Clinic (unmarked)
+* > Balagrae Roman Barracks
+* > Asklepieion
+* > Theras Ampelos
+* > Balagrae Fields (unmarked)
+
+* Viewpoint 1 of 4
+* Viewpoint 2 of 4
+* Viewpoint 3 of 4
+* Viewpoint 4 of 4
+* Oracle of Apollo
+* Prasinos Outpost
+* Forsaken Sanctuary
+* Desperate Gully Hideout
+* Collis Roman Hunting Camp
+* Kastor High Hideout
+* Poludeukes Hideout
+* Poimen Relay
+* Shrine to Hygieia
+* Aquaeductus Kyrenaike
+* Lumber Depots
+* Necropolis Hideout
+* Roman Camp of Surus
+* Roman Quarry Camp
+* Hapti & Merope’s Honey Farm (unmarked)
+* Sacrificing Men (Easter Egg)
+* Kyrenaike Roman Citadel
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
+* Unvisited
 
 ## Egypt
 ### Paraitonion
-* Add
+* Unvisited
+* Add (unmarked)
 
 ### Libue
-* Add
+* Unvisited
+* Unvisited
+* Unvisited
+* Ptolemy Statue
+* Saragina Camp
 
 ### Great Green Sea
 * East Mediterranean Trireme
