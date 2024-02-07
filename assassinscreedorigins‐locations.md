@@ -21,29 +21,34 @@ City
 
 ### Kyrenaika
 * Apollonia
-* Lighthouse of Apollonia (unmarked) (Viewpoint) (Fast Travel)
-* Apollonia Fields
-* Apollonia Roman Barracks
-* Silphion Farm
-* Sunken Shrine of Aristoteles
-* Thibron Expedition Shipwreck
+** Harbor District
+* > Lighthouse of Apollonia (unmarked) (Viewpoint) (Fast Travel)
+* > Apollonia Fields
+* > Apollonia Roman Barracks
+* > Silphion Farm
+* > Sunken Shrine of Aristoteles
+* > Thibron Expedition Shipwreck
+** Agora District
+* > Apollonia Agora (unmarked)
 
-### Cyrene
+#### Cyrene
 City
 
 * Akropolis District
-* > Roman Akropolis
+* > Roman Akropolis (Temple of Mars)
 * > Cyrene Symposium (unmarked)
 * > Apollonion of Cyrene (Temple of Apollo)
 * > Tomb of Battos
 * Agora District
 * > Temple of Nike (unmarked)
 * > Cyrene Agora (unmarked)
-* Apollonia Street (unmarked)
+* Bathhouse District
+* > Apollonia Street (unmarked)
 * > Cyrene Bathhouse (unmarked)
 * > Cyrene Barracks
 * > North Gate (unmarked)
-* Main Street (unmarked)
+* Main District
+* > Main Street (unmarked)
 * > Diocles’ House (unmarked)
 * > Cyrene Arena (Gladiator Arena) (Fast Travel)
 * > Main Gate (unmarked)
@@ -54,7 +59,24 @@ City
 * > South Gate (unmarked)
 
 ### Marmarica
-* Add
+* Hudor Fountain
+* Erythron Dye Warehouse
+* Archile Pandocheion
+* Leander’s Villa
+* Viewpoint 1 of 2
+* Viewpoint 2 of 2
+* Desolated Lookout
+* Legio XXXVII Roman Docks
+* Chersonesos Roman Fort
+* Cape Chersonesos Settlement
+* Bemulos Roman Tower
+* Theodoros Roadside Camp
+* Lion Lair
+* Livius Roman Tower
+* Endumion’s Nemein
+* Hydrax Roman Camp
+* Kelida Hideout
+* Unvisited
 
 ### Green Mountains
 * Add
