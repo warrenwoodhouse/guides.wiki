@@ -1,0 +1,170 @@
+# Midtown
+* The Empire State Building
+* The Chrysler Building
+* > Fact: During development of Marvel’s Spider-Man: Miles Morales, the developers lost the license to design the iconic Chrysler Building and this is why you only see the shell of the building itself
+* Grand Central Terminal
+* > Also Known As: GC Station
+* The COLEXCO Building
+* Pershing Square Plaza
+* Park Avenue Viaduct
+* United Nations
+* Wakanda Embassy
+* Symkarian Embassy
+* The N.Y. Financial Building
+* N.Y. Financial Savings Bank
+* Madison Square Park
+* Times Square
+* New York Public Library
+* Oscorp Industries Tower
+* Chandler Davidson - South Tower
+* Chandler Davidson - North Tower
+* Midtown Docks
+* St. Patrick’s Cathedral
+* The Flatiron Building
+* The Happy Holidays Building
+* Rockefeller Center
+* Radio City Music Hall
+* Rand Corporation.
+
+# Chinatown
+* Stuyvesant Village
+* Williamsburg Bridge
+* Koreatown
+* East Village
+* Roxxon Reactor Facility
+* Confucius Plaza
+* Peter Parker’s Apartment
+* F.E.A.S.T. South: Rutherford Place & 6th Street
+* Mott Street
+* Fishmarket
+* The Bowery
+* Manhattan Bridge
+* Chinatown Gate
+
+# Financial District
+* Brooklyn Bridge
+* Damage Control
+* Public School
+* The Municipal Building
+* City Hall
+* > City Hall Fountain
+* City Court
+* New York Supreme Court
+* Roxxon Corporation. HQ
+* Seaport
+* Battery Park
+* Battery City
+* TriBeCa Marina
+* TrBeCa
+* The Freedom Tower
+* Roxxon Research Facility
+* Trinity Church
+* Wall Street
+* Canal Street
+* Canal Street Subway Station
+
+# Liberty Island
+* Statue of Liberty
+
+# Ellis Island
+* New York Public Immigration Hospital
+
+# Greenwich
+* Glam Mall (Story Mission Related: Hold Onto your Web-Shooters)
+* Washington Square
+* > Washington Square Park
+* > Washington Square Arch
+* > ESU Winter Bash at Washington Square Park (Story Mission Related: Hold Onto your Web-Shooters)
+* ESU Empire State University
+* MJ Watson’s Apartment
+* Mason’s Repairs Shop (Story Mission Related: Someone Left the Lights On...)
+* Art Museum
+* The High Line (Story Mission Related: Hold Onto your Web-Shooters)
+
+# Hell's Kitchen
+* Madison Square Garden
+* Hudson Rail Yards (Story Mission Related: Harlem Trains Out of Service)
+* > Rail Access Tunnel
+* Roxxon Energy Plant - Hell’s Kitchen (Story Mission Related: Hold Onto your Web-Shooters)
+* The High Line (Story Mission Related: Hold Onto your Web-Shooters)
+* Clinton Mission Shelter
+* Josie’s Bar
+* Duke’s Bar
+* Nelson & Murdock Attorneys Office
+* Jessica Jones’ Apartment
+* Hell’s Kitchen Docks
+* NYC Pizza (Story Mission Related: Hold Onto your Web-Shooters)
+* Stuart Shipping Docks
+* Recycling Center
+* Friar’s Coffee
+* Fisk Tower
+* > Underground HQ
+* The Post Office Building
+
+# Upper West Side
+* New York Natural History Museum
+* Columbus Circle
+* West End Park
+* Morningside University
+* Morningside Heights
+* Oscorp Industries Records Facility
+* Elle Jude Hotel: 78th Street & West End Avenue (Story Mission Related: Reconnecting)
+* Abandoned Subway Tunnel
+* Oscorp Science Center
+* Mick’s Diner
+* > Statue of Mick (Trophy: Best Fries in Town)
+* Firehouse
+
+# Harlem
+* Cathedral Street-110th Street Subway Station
+* Braithwaite Bridge
+* F.E.A.S.T. North
+* CJ Walker Park
+* Caleb’s Clean Cuts
+* The Bar With No Name
+* Pale Riderz MC
+* Harlem Church
+* > Ben Parker’s Grave
+* > May Parker’s Grave
+* > Jefferson Davis’ Grave
+* Roxxon Plaza
+* Morales’ Family Apartment
+* Harlem Street Art No. 1
+* Harlem Street Art. No. 2
+* Harlem Street Art No. 3
+* Teo’s Grocery Deli-y-Mas / Teo’s Bodega
+
+# Upper East Side
+* Gracie Mansion: 3rd Street & East 89th Street
+* > Gracie Mansion Park: 3rd Street & East 89th Street
+* East End Park
+* The Castle
+* Gem Theatre
+* The Avenger’s Tower
+* Osborn’s Family Apartment
+* The S. R. Guggenheim Art Gallery
+* El Barrio Art Gallery
+* Latin American Museum
+* Upper East Side Docks
+* Queensboro Bridge
+* Yorkville
+
+# Raft Island
+* The Raft Correctional Facility
+* Queensboro Bridge
+
+# Roosevelt Island
+* Roosevelt Island
+* Queensboro Bridge
+
+# Central Park
+* Central Park
+* Bethesda Fountain
+* The Lake
+* Belvedere Castle
+* Naumburg Bandshell
+* Cleopatra’s Needle
+* The Pond
+* Meadows Hill
+* Cherry Hill
+* MoMCA Museum of Modern Contemporary Art
