@@ -34,7 +34,7 @@
 * Roxxon Reactor Facility
 * Confucius Plaza
 * Peter Parker’s Former Apartment: 410 Chelsea Street
-* F.E.A.S.T. South: Rutherford Place & 6th Street
+* F.E.A.S.T. South: P.S. 19 Asher Levy School, Rutherford Place & 6th Street
 * Mott Street
 * Fishmarket
 * The Bowery
@@ -77,7 +77,7 @@
 * > Washington Square Arch
 * > ESU Winter Bash at Washington Square Park (Story Mission Related: Hold Onto your Web-Shooters)
 * ESU Empire State University
-* MJ Watson’s Apartment
+* MJ Watson’s Apartment: 1st Street & University Place
 * Mason’s Repairs Shop (Story Mission Related: Someone Left the Lights On...)
 * Art Museum
 * The High Line (Story Mission Related: Hold Onto your Web-Shooters)
@@ -94,7 +94,7 @@
 * Nelson & Murdock Attorneys Office: Suite 316, 211 West 47th Street
 * Jessica Jones’ Apartment
 * Hell’s Kitchen Docks
-* NYC Pizza (Story Mission Related: Hold Onto your Web-Shooters)
+* NYC Pizza (Story Mission Related: Hold Onto your Web-Shooters): 11th Street & 7th Avenue
 * Stuart Shipping Docks
 * Recycling Center
 * Friar’s Coffee
