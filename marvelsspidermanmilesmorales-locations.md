@@ -25,6 +25,8 @@
 * Rockefeller Center
 * Radio City Music Hall
 * Rand Corporation.
+* High Line Storage: Between 59th Street, York Avenue, Park Avenue & 57th Street
+* > Crime Scene at Storage Warehouse: Between 59th Street, York Avenue, Park Avenue & 57th Street
 
 # Chinatown
 * Stuyvesant Village
@@ -40,6 +42,7 @@
 * The Bowery
 * Manhattan Bridge
 * Chinatown Gate
+* Daves’ Complete Auto Repair: 14th Street & Camel Street
 
 # Financial District
 * Brooklyn Bridge
