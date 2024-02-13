@@ -118,23 +118,33 @@
 * Firehouse
 
 # Harlem
-* Cathedral Street-110th Street Subway Station
-* Braithwaite Bridge
-* F.E.A.S.T. North
-* CJ Walker Park
-* Caleb’s Clean Cuts
-* The Bar With No Name
+* Cathedral Street-110th Street Subway Station: add
+* > Story Mission Related: add
+* Braithwaite Bridge: add
+* > Story Mission Related: add
+* > Real Life: George Washington Bridge
+* F.E.A.S.T. North: add
+* > Side Mission Related: add
+* CJ Walker Park: 5th Avenue & West 120th Street
+* > Side Mission Related: add
+* Sugar Hill: add
+* Caleb’s Clean Cuts: add
+* > Side Mission Related: Robbers Target Local Biz
+* The Bar With No Name: add
 * Pale Riderz MC: Ninetta Avenue & Clarisson Street
-* Harlem Church
+* Harlem Church: add
 * > Ben Parker’s Grave
 * > May Parker’s Grave
-* > Jefferson Davis’ Grave
+* > Jefferson Davis’ Grave (Trophy: Never Give Up)
 * Roxxon Plaza
-* Morales’ Family Apartment
-* Harlem Street Art No. 1
-* Harlem Street Art. No. 2
-* Harlem Street Art No. 3
-* Teo’s Grocery Deli-y-Mas / Teo’s Bodega
+* Our New Apartment: add
+* > Also Known As: Morales’ Family Apartment
+* > Interior; Story Mission Related: add
+* Harlem Street Art No. 1: add
+* Harlem Street Art. No. 2: add
+* Harlem Street Art No. 3: add
+* Teo’s Grocery Deli-y-Mas: add
+* > Also Known As: Teo’s Bodega
 * Arches in Harlem: West 114th Street & West Central Park Boulevard
 
 # Upper East Side
