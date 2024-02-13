@@ -33,7 +33,7 @@
 * East Village
 * Roxxon Reactor Facility
 * Confucius Plaza
-* Peter Parker’s Apartment
+* Peter Parker’s Former Apartment: 410 Chelsea Street
 * F.E.A.S.T. South: Rutherford Place & 6th Street
 * Mott Street
 * Fishmarket
@@ -62,6 +62,7 @@
 * Wall Street
 * Canal Street
 * Canal Street Subway Station
+* NYPD New York Police Department HQ: One Police Plaza Building, 1 Police Plaza
 
 # Liberty Island
 * Statue of Liberty
@@ -88,9 +89,9 @@
 * Roxxon Energy Plant - Hell’s Kitchen (Story Mission Related: Hold Onto your Web-Shooters)
 * The High Line (Story Mission Related: Hold Onto your Web-Shooters)
 * Clinton Mission Shelter
-* Josie’s Bar
+* Josie’s Bar: Bawdy Street & West 44th Street
 * Duke’s Bar
-* Nelson & Murdock Attorneys Office
+* Nelson & Murdock Attorneys Office: Suite 316, 211 West 47th Street
 * Jessica Jones’ Apartment
 * Hell’s Kitchen Docks
 * NYC Pizza (Story Mission Related: Hold Onto your Web-Shooters)
@@ -100,6 +101,7 @@
 * Fisk Tower
 * > Underground HQ
 * The Post Office Building
+* Consolidated Shipping
 
 # Upper West Side
 * New York Natural History Museum
@@ -107,7 +109,7 @@
 * West End Park
 * Morningside University
 * Morningside Heights
-* Oscorp Industries Records Facility
+* Oscorp Industries Records Facility: East 101st Street & Chain Street
 * Elle Jude Hotel: 78th Street & West End Avenue (Story Mission Related: Reconnecting)
 * Abandoned Subway Tunnel
 * Oscorp Science Center
@@ -122,7 +124,7 @@
 * CJ Walker Park
 * Caleb’s Clean Cuts
 * The Bar With No Name
-* Pale Riderz MC
+* Pale Riderz MC: Ninetta Avenue & Clarisson Street
 * Harlem Church
 * > Ben Parker’s Grave
 * > May Parker’s Grave
@@ -133,6 +135,7 @@
 * Harlem Street Art. No. 2
 * Harlem Street Art No. 3
 * Teo’s Grocery Deli-y-Mas / Teo’s Bodega
+* Arches in Harlem: West 114th Street & West Central Park Boulevard
 
 # Upper East Side
 * Gracie Mansion: 3rd Street & East 89th Street
@@ -140,7 +143,7 @@
 * East End Park
 * The Castle
 * Gem Theatre
-* The Avenger’s Tower
+* The Avenger’s Tower: East 83rd Street & Park Avenue
 * Osborn’s Family Apartment
 * The S. R. Guggenheim Art Gallery
 * El Barrio Art Gallery
