@@ -127,9 +127,8 @@
 * Braithwaite Bridge: add
 * > Real Life: George Washington Bridge
 * F.E.A.S.T. North: East 135th Street & Garvey Street
-* > Side Mission Related: add
+* > Formerly: Harlem Art Museum
 * CJ Walker Park: 5th Avenue & West 120th Street
-* > Side Mission Related: add
 * Sugar Hill: add
 * Caleb’s Clean Cuts: add
 * > Side Mission Related: Robbers Target Local Biz
@@ -142,12 +141,14 @@
 * Roxxon Plaza
 * Our New Apartment: add
 * > Also Known As: Morales’ Family Apartment
-* Harlem Street Art No. 1: add
-* Harlem Street Art. No. 2: add
-* Harlem Street Art No. 3: add
+* Harlem Street Art No. 1: Spider-Man Mural: add
+* Harlem Street Art. No. 2: Black Lady Mural: add
+* Harlem Street Art No. 3: Add: add
 * Teo’s Grocery Deli-y-Mas: add
 * > Also Known As: Teo’s Bodega
 * Arches in Harlem: West 114th Street & West Central Park Boulevard
+* Pump Station: West 126th Street & St. Nicholas Avenue
+* Storm Drain: Hwy 38M & 5th Avenue
 
 ## Upper East Side
 * Gracie Mansion: 3rd Street & East 89th Street
