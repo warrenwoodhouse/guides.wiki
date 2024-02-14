@@ -126,7 +126,7 @@
 * > Story Mission Related: add
 * Braithwaite Bridge: add
 * > Real Life: George Washington Bridge
-* F.E.A.S.T. North: add
+* F.E.A.S.T. North: East 135th Street & Garvey Street
 * > Side Mission Related: add
 * CJ Walker Park: 5th Avenue & West 120th Street
 * > Side Mission Related: add
