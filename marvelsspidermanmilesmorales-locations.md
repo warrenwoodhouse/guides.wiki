@@ -114,7 +114,8 @@
 * Morningside University
 * Morningside Heights
 * Oscorp Industries Records Facility: East 101st Street & Chain Street
-* Elle Jude Hotel: 78th Street & West End Avenue
+* Elle Jude Hotel: West 81st Street & Riverside Drive
+* > Mentioned As: 78th Street & West End Avenue
 * Abandoned Subway Tunnel
 * Oscorp Science Center
 * Mick’s Diner
@@ -223,7 +224,8 @@
 * > Rail Access Tunnel
 
 ## Reconnecting
-* Rooftop of Elle Jude Hotel: 78th Street & West End Avenue, Upper West Side
+* Rooftop of Elle Jude Hotel: West 81st Street & Riverside Drive, Upper West Side
+* > Mentioned As: 78th Street & West End Avenue
 
 ## Time to Rally
 * East 127th Street
