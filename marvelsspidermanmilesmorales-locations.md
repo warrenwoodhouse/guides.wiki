@@ -268,6 +268,17 @@
 * C.J. Walker Park: add, Harlem
 * Roxxon Plaza: add, Harlem
 
+# Side Mission Locations
+## Harlem Trains Out of Service - Side Mission Locations
+* Harlem Street Art No. 3: Frog Mural: add, Harlem
+* East 127th Street Station
+* Grand Central Terminal
+* Hudson Rail Yards: add
+* > Rail Access Tunnel
+
+## Harlem F.E.A.S.T. Shut Down
+* Storm Drain: Hwy 38M & 5th Avenue, Harlem
+
 # Easter Eggs
 Add
 
