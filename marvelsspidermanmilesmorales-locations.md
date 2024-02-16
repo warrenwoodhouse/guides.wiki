@@ -150,6 +150,7 @@
 * Arches in Harlem: West 114th Street & West Central Park Boulevard
 * Pump Station: West 126th Street & St. Nicholas Avenue
 * Storm Drain: Hwy 38M & 5th Avenue
+* Harlem Sanitarium: Convent Avenue & West 116th Street
 
 ## Upper East Side
 * Gracie Mansion: 3rd Street & East 89th Street
