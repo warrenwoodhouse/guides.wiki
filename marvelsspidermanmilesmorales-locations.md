@@ -135,7 +135,8 @@
 * > Side Mission Related: Robbers Target Local Biz
 * The Bar With No Name: add
 * Pale Riderz MC: Ninetta Avenue & Clarisson Street
-* Harlem Church: add
+* Church of Intercession: West 147th Street & Amsterdam Avenue
+* > Church of Intercession Cemetery
 * > Ben Parker’s Grave
 * > May Parker’s Grave
 * > Jefferson Davis’ Grave (Trophy: Never Give Up)
