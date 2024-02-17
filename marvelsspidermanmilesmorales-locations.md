@@ -90,6 +90,7 @@
 
 ## Hell's Kitchen
 * Madison Square Garden
+* > Square Station
 * Hudson Rail Yards: add
 * > Rail Access Tunnel
 * Roxxon Energy Plant - Hell’s Kitchen
@@ -106,7 +107,7 @@
 * Friar’s Coffee
 * Fisk Tower
 * > Underground HQ
-* The Post Office Building
+* The Post Office Building: Clinton Avenue & West 30th Street
 * Consolidated Shipping
 
 ## Upper West Side
