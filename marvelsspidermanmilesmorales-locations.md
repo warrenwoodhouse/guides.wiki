@@ -63,6 +63,7 @@
 * The Freedom Tower
 * Roxxon Research Facility: underneath Wall Street & Canal Street
 * Trinity Church
+* > Trinity Church Cemetery
 * Wall Street
 * Canal Street
 * Canal Street Subway Station
@@ -84,14 +85,15 @@
 * MJ Watson’s Apartment: 1st Street & University Place
 * Mason’s Repairs Shop: add
 * Art Museum
-* The High Line: add, Chelsea
+* The High Line: The High Line, Chelsea
+* Octavius Industries: Octavius Industries, Goulden Meat Co., Jane Street & Charles Street, Chelsea
 
 ## Hell's Kitchen
 * Madison Square Garden
 * Hudson Rail Yards: add
 * > Rail Access Tunnel
 * Roxxon Energy Plant - Hell’s Kitchen
-* The High Line
+* The High Line: The High Line, Meatpacking District
 * Clinton Mission Shelter
 * Josie’s Bar: Bawdy Street & West 44th Street
 * Duke’s Bar
