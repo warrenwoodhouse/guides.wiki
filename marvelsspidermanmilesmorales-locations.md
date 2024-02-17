@@ -128,7 +128,7 @@
 ## Harlem
 * Cathedral Street-110th Street Subway Station: add
 * > Story Mission Related: add
-* Braithwaite Bridge: add
+* Braithwaite Bridge: West 141st Street & Amsterdam Avenue
 * > Real Life: George Washington Bridge
 * F.E.A.S.T. North: East 135th Street & Garvey Street
 * > Formerly: Harlem Art Museum
@@ -146,6 +146,7 @@
 * Roxxon Plaza
 * Our New Apartment: add
 * > Also Known As: Morales’ Family Apartment
+* > During Epilogue It’s Called: Home
 * Harlem Street Art No. 1: Spider-Man Mural: add
 * Harlem Street Art. No. 2: Black Lady Mural: add
 * Harlem Street Art No. 3: Add: add
