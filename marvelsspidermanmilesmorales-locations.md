@@ -110,6 +110,7 @@
 * > Underground HQ
 * The Post Office Building: Clinton Avenue & West 30th Street
 * Consolidated Shipping
+* The Daily Bugle: 34th Street & Central Park West
 
 ## Upper West Side
 * New York Natural History Museum
