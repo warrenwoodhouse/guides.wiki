@@ -76,7 +76,8 @@
 * New York Public Immigration Hospital
 
 ## Greenwich
-* Glam Mall
+* Glam Mall: 8th Avenue & 9th Street
+* Smythe International: 8th Avenue & 9th Street
 * Washington Square
 * > Washington Square Park
 * > Washington Square Arch
